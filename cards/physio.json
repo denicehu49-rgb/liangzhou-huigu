@@ -1,0 +1,3314 @@
+[
+  {
+    "id": "ecf",
+    "block": "生理",
+    "chapter": "绪论",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "生理学说的内环境是{{细胞外液}}，包括血浆、组织液、淋巴液和脑脊液。其中最活跃的是{{血浆}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "not-ecf",
+    "block": "生理",
+    "chapter": "绪论",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "胃液、肠液、汗液、尿液和膀胱内的液体与外界相通，{{不属于}}内环境。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "steady",
+    "block": "生理",
+    "chapter": "绪论",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "稳态是内环境的温度、pH、渗透压和成分的{{相对恒定}}。维持稳态主要靠{{负反馈}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "reflex",
+    "block": "生理",
+    "chapter": "绪论",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "神经调节通过{{反射}}完成，是最主要的调节方式。反射弧包括感受器、传入神经、中枢、传出神经和{{效应器}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "reg-table",
+    "block": "生理",
+    "chapter": "绪论",
+    "day": 9,
+    "type": "table",
+    "caption": "三种调节的特点。",
+    "headers": [
+      "方式",
+      "特点"
+    ],
+    "rows": [
+      [
+        "神经调节",
+        "迅速、精确、短暂"
+      ],
+      [
+        "体液调节",
+        "缓慢、持久、弥散"
+      ],
+      [
+        "自身调节",
+        "幅度和范围都较小"
+      ]
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "reg-r0c1",
+    "block": "生理",
+    "chapter": "绪论",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "方式是神经调节时，特点是{{迅速、精确、短暂}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "reg-r1c1",
+    "block": "生理",
+    "chapter": "绪论",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "方式是体液调节时，特点是{{缓慢、持久、弥散}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "reg-r2c1",
+    "block": "生理",
+    "chapter": "绪论",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "方式是自身调节时，特点是{{幅度和范围都较小}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "paracrine",
+    "block": "生理",
+    "chapter": "绪论",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "生长抑素在胰岛内抑制 α 细胞，不经血液，这是{{旁分泌}}。血管升压素由下丘脑神经元合成、神经垂体释放，这是{{神经内分泌}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "auto",
+    "block": "生理",
+    "chapter": "绪论",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "入球小动脉压力升高时滤过率仍能保持稳定，这种不依赖神经和体液的调节叫{{自身调节}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "neg",
+    "block": "生理",
+    "chapter": "绪论",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "负反馈使受控部分朝着与原先{{相反}}的方向变。动脉血压的压力感受性反射是{{负反馈}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "pos",
+    "block": "生理",
+    "chapter": "绪论",
+    "day": 9,
+    "type": "list",
+    "prompt": "讲义里的正反馈例子",
+    "items": [
+      "排尿",
+      "分娩",
+      "血液凝固"
+    ],
+    "note": "发热后通过皮肤血管和汗腺调节体温，是负反馈，不是正反馈。",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "membrane",
+    "block": "生理",
+    "chapter": "细胞",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "细胞膜的分子结构目前以{{液态镶嵌}}模型为主，主要成分是脂质和蛋白质。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "simple",
+    "block": "生理",
+    "chapter": "细胞",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "O2、CO2、N2、类固醇激素和乙醇跨膜属于{{单纯扩散}}，顺浓度、不耗能。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "channel",
+    "block": "生理",
+    "chapter": "细胞",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "经通道的易化扩散有{{离子选择性}}和{{门控}}特性，例如钠、钾的快速流动。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "carrier",
+    "block": "生理",
+    "chapter": "细胞",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "经载体的易化扩散有结构特异性、{{饱和现象}}和{{竞争性抑制}}。葡萄糖进出红细胞属于这一类。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "pump",
+    "block": "生理",
+    "chapter": "细胞",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "钠泵每消耗 1 分子 ATP，泵出{{3}}个 Na+、泵入{{2}}个 K+。它是原发性主动转运，本质是{{ATP酶}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "pump-use",
+    "block": "生理",
+    "chapter": "细胞",
+    "day": 9,
+    "type": "list",
+    "prompt": "钠泵活动的意义",
+    "items": [
+      "维持胞内高钾，保证许多代谢反应",
+      "维持胞内渗透压和细胞容积",
+      "建立电活动所需的浓度梯度",
+      "为继发性主动转运储备势能"
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "secondary",
+    "block": "生理",
+    "chapter": "细胞",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "小肠和近端肾小管吸收葡萄糖，是借钠浓度梯度的{{继发性主动转运}}，间接耗能。肌细胞把葡萄糖转进来若顺梯度、靠载体，则是{{易化扩散}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "vesicle",
+    "block": "生理",
+    "chapter": "细胞",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "神经递质释放是{{出胞}}。大分子或团块被包进细胞是{{入胞}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "rp",
+    "block": "生理",
+    "chapter": "细胞",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "静息电位是外{{正}}内{{负}}，又叫极化。安静时膜对{{K+}}通透性最高，所以静息电位接近钾的平衡电位。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "ap",
+    "block": "生理",
+    "chapter": "细胞",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "动作电位升支主要是{{Na+}}内流，复极主要是{{K+}}外流。锋电位是动作电位的标志。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "threshold",
+    "block": "生理",
+    "chapter": "细胞",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "能触发动作电位的临界膜电位叫{{阈电位}}。阈值越小，兴奋性越{{高}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "refractory",
+    "block": "生理",
+    "chapter": "细胞",
+    "day": 9,
+    "type": "list",
+    "prompt": "一次兴奋后兴奋性变化的顺序",
+    "items": [
+      "绝对不应期",
+      "相对不应期",
+      "超常期",
+      "低常期"
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "excitable",
+    "block": "生理",
+    "chapter": "细胞",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "神经细胞、肌细胞和部分腺细胞能产生动作电位，称为{{可兴奋细胞}}。兴奋的标志是{{动作电位}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "osm-table",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "table",
+    "caption": "两种血浆渗透压。单位是 mOsm/(kg·H2O)。",
+    "headers": [
+      "渗透压",
+      "大约数值",
+      "来源",
+      "作用"
+    ],
+    "rows": [
+      [
+        "晶体渗透压",
+        "约 298.7",
+        "主要来自 Na+ 和 Cl-",
+        "维持细胞内外水平衡"
+      ],
+      [
+        "胶体渗透压",
+        "约 1.3",
+        "主要来自白蛋白",
+        "维持血管内外水平衡"
+      ]
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "osm-r0c1",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "渗透压是晶体渗透压时，大约数值是{{约 298.7}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "osm-r0c2",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "渗透压是晶体渗透压时，来源是{{主要来自 Na+ 和 Cl-}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "osm-r0c3",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "渗透压是晶体渗透压时，作用是{{维持细胞内外水平衡}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "osm-r1c1",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "渗透压是胶体渗透压时，大约数值是{{约 1.3}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "osm-r1c2",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "渗透压是胶体渗透压时，来源是{{主要来自白蛋白}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "osm-r1c3",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "渗透压是胶体渗透压时，作用是{{维持血管内外水平衡}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "nacl",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "0.9% NaCl 既是{{等渗}}溶液，也是{{等张}}溶液。血浆 pH 正常是{{7.35～7.45}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "buffer",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "血浆最重要的缓冲对是{{NaHCO3}}/{{H2CO3}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "rbc-n",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "成年男性红细胞约（4.0～5.5）×10^12/L，血红蛋白{{120～160}} g/L。女性血红蛋白{{110～150}} g/L。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "rbc-shape",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "成熟红细胞{{无核}}，双凹圆碟形，直径约{{7～8}} μm。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "esr",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "血沉越快，悬浮稳定性越{{小}}。球蛋白和纤维蛋白原增多会使血沉{{加快}}。",
+    "note": "把正常人的红细胞放进血沉快者的血浆，沉降也会加快，说明主要因素在血浆。",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "fragility",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "NaCl 降到约 0.42%～0.46% 时部分红细胞开始破裂，降到{{0.28%～0.32%}}时全部溶血。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "wbc-table",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "table",
+    "caption": "白细胞分类比例。总数（4～10）×10^9/L。",
+    "headers": [
+      "细胞",
+      "比例"
+    ],
+    "rows": [
+      [
+        "中性粒细胞",
+        "50%～70%"
+      ],
+      [
+        "淋巴细胞",
+        "20%～40%"
+      ],
+      [
+        "单核细胞",
+        "3%～8%"
+      ],
+      [
+        "嗜酸性粒细胞",
+        "0.5%～5%"
+      ],
+      [
+        "嗜碱性粒细胞",
+        "0%～1%"
+      ]
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "wbc-r0c1",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "细胞是中性粒细胞时，比例是{{50%～70%}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "wbc-r1c1",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "细胞是淋巴细胞时，比例是{{20%～40%}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "wbc-r2c1",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "细胞是单核细胞时，比例是{{3%～8%}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "wbc-r3c1",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "细胞是嗜酸性粒细胞时，比例是{{0.5%～5%}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "wbc-r4c1",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "细胞是嗜碱性粒细胞时，比例是{{0%～1%}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "plt",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "血小板约（100～300）×10^9/L，由{{巨核细胞}}胞质脱落。调节生成最重要的是{{血小板生成素}}，主要由肝产生。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "plt-fun",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "list",
+    "prompt": "血小板的功能",
+    "items": [
+      "参与生理性止血",
+      "维持血管壁完整性"
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "clot-start",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "内源性凝血全部因子在血液中，由{{FⅫ}}启动。外源性由组织损伤产生的{{FⅢ}}启动。两条路在{{FⅩ}}汇合。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "serum",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "血清比血浆少了{{纤维蛋白原}}以及 FⅡ、FⅤ、FⅧ、FⅩⅢ 等凝血因子。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "abo-table",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "table",
+    "caption": "ABO 血型。抗体多是 IgM，不通过胎盘。",
+    "headers": [
+      "血型",
+      "红细胞抗原",
+      "血浆抗体"
+    ],
+    "rows": [
+      [
+        "A型",
+        "A抗原",
+        "抗B"
+      ],
+      [
+        "B型",
+        "B抗原",
+        "抗A"
+      ],
+      [
+        "AB型",
+        "A和B抗原",
+        "没有抗体"
+      ],
+      [
+        "O型",
+        "没有A、B抗原",
+        "抗A和抗B"
+      ]
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "abo-r0c1",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "血型是A型时，红细胞抗原是{{A抗原}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "abo-r0c2",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "血型是A型时，血浆抗体是{{抗B}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "abo-r1c1",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "血型是B型时，红细胞抗原是{{B抗原}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "abo-r1c2",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "血型是B型时，血浆抗体是{{抗A}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "abo-r2c1",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "血型是AB型时，红细胞抗原是{{A和B抗原}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "abo-r2c2",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "血型是AB型时，血浆抗体是{{没有抗体}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "abo-r3c1",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "血型是O型时，红细胞抗原是{{没有A、B抗原}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "abo-r3c2",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "血型是O型时，血浆抗体是{{抗A和抗B}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "rh",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "红细胞上有{{D}}抗原为 Rh 阳性。Rh 阴性母亲怀 Rh 阳性胎儿，溶血多发生在{{第二次}}妊娠。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "abo-child",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "父亲 A 型、母亲 O 型，子女可以是{{A}}型或{{O}}型，不会是 B 型或 AB 型。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "cycle-table",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "table",
+    "caption": "左心室各期。房室瓣、主动脉瓣：开或关。",
+    "headers": [
+      "时期",
+      "房室瓣",
+      "主动脉瓣",
+      "要点"
+    ],
+    "rows": [
+      [
+        "等容收缩",
+        "关",
+        "关",
+        "室内压上升最快"
+      ],
+      [
+        "快速射血",
+        "关",
+        "开",
+        "室内压和主动脉压最高"
+      ],
+      [
+        "减慢射血",
+        "关",
+        "开",
+        "后期室内压已低于主动脉压"
+      ],
+      [
+        "等容舒张",
+        "关",
+        "关",
+        "室内压急剧下降"
+      ],
+      [
+        "快速充盈",
+        "开",
+        "关",
+        "心室抽吸"
+      ],
+      [
+        "心房收缩",
+        "开",
+        "关",
+        "心室容积在此前的充盈末最大"
+      ]
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "cycle-r0c1",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "时期是等容收缩时，房室瓣是{{关}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "cycle-r0c2",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "时期是等容收缩时，主动脉瓣是{{关}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "cycle-r0c3",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "时期是等容收缩时，要点是{{室内压上升最快}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "cycle-r1c1",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "时期是快速射血时，房室瓣是{{关}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "cycle-r1c2",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "时期是快速射血时，主动脉瓣是{{开}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "cycle-r1c3",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "时期是快速射血时，要点是{{室内压和主动脉压最高}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "cycle-r2c1",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "时期是减慢射血时，房室瓣是{{关}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "cycle-r2c2",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "时期是减慢射血时，主动脉瓣是{{开}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "cycle-r2c3",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "时期是减慢射血时，要点是{{后期室内压已低于主动脉压}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "cycle-r3c1",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "时期是等容舒张时，房室瓣是{{关}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "cycle-r3c2",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "时期是等容舒张时，主动脉瓣是{{关}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "cycle-r3c3",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "时期是等容舒张时，要点是{{室内压急剧下降}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "cycle-r4c1",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "时期是快速充盈时，房室瓣是{{开}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "cycle-r4c2",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "时期是快速充盈时，主动脉瓣是{{关}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "cycle-r4c3",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "时期是快速充盈时，要点是{{心室抽吸}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "cycle-r5c1",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "时期是心房收缩时，房室瓣是{{开}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "cycle-r5c2",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "时期是心房收缩时，主动脉瓣是{{关}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "cycle-r5c3",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "时期是心房收缩时，要点是{{心室容积在此前的充盈末最大}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "fill",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "心室充盈的主要动力是心室舒张的{{抽吸}}，不是心房收缩。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "iso",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "等容收缩期房室瓣和半月瓣都{{关闭}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "sv",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "每搏输出量约{{70 ml}}。射血分数是搏出量除以舒张末期容积，约{{55%～65%}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "co",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "男性心输出量约{{4.5～6.0}} L/min。心率超过{{160～180}}次/分时，充盈不足，输出量下降。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "afterload",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "心室的后负荷是{{大动脉血压}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "myocyte",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "心房肌、心室肌是工作细胞，有兴奋、传导和收缩，没有自律。窦房结是{{慢反应}}自律细胞。浦肯野细胞是{{快反应}}自律细胞。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "myoap-table",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "table",
+    "caption": "心室肌动作电位。平台期是心肌的特点。",
+    "headers": [
+      "分期",
+      "离子",
+      "名称"
+    ],
+    "rows": [
+      [
+        "0期",
+        "Na+内流",
+        "快速去极"
+      ],
+      [
+        "1期",
+        "K+外流",
+        "快速复极初期"
+      ],
+      [
+        "2期",
+        "Ca2+内流和K+外流",
+        "平台期"
+      ],
+      [
+        "3期",
+        "K+外流增加",
+        "快速复极末期"
+      ],
+      [
+        "4期",
+        "钠泵、钙泵",
+        "静息期"
+      ]
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "myoap-r0c1",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "分期是0期时，离子是{{Na+内流}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "myoap-r0c2",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "分期是0期时，名称是{{快速去极}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "myoap-r1c1",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "分期是1期时，离子是{{K+外流}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "myoap-r1c2",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "分期是1期时，名称是{{快速复极初期}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "myoap-r2c1",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "分期是2期时，离子是{{Ca2+内流和K+外流}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "myoap-r2c2",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "分期是2期时，名称是{{平台期}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "myoap-r3c1",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "分期是3期时，离子是{{K+外流增加}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "myoap-r3c2",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "分期是3期时，名称是{{快速复极末期}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "myoap-r4c1",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "分期是4期时，离子是{{钠泵、钙泵}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "myoap-r4c2",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "分期是4期时，名称是{{静息期}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "pacemaker",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "窦房结自动节律的基础是{{4期自动去极化}}。0期主要是{{Ca2+}}缓慢内流。窦房结自律性约每分钟{{100}}次，是最高的。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "erp",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "心肌有效不应期特别长，一直延续到收缩后的舒张早期，所以心肌不会发生{{完全强直收缩}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "av-delay",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "兴奋通过房室结很慢，称为{{房室延搁}}。它保证心房收缩后心室才收缩，有利于{{充盈}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "bp-table",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "table",
+    "caption": "影响血压的因素。外周阻力主要看舒张压。",
+    "headers": [
+      "变化",
+      "血压",
+      "脉压"
+    ],
+    "rows": [
+      [
+        "搏出量增加",
+        "收缩压明显升高",
+        "脉压增大"
+      ],
+      [
+        "心率增加",
+        "舒张压明显升高",
+        "脉压减小"
+      ],
+      [
+        "外周阻力增加",
+        "舒张压明显升高",
+        "脉压减小"
+      ],
+      [
+        "大动脉顺应性降低",
+        "收缩压升高、舒张压可降低",
+        "脉压明显增大"
+      ],
+      [
+        "大失血",
+        "收缩压和舒张压都下降",
+        "脉压变小"
+      ]
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "bp-r0c1",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "变化是搏出量增加时，血压是{{收缩压明显升高}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "bp-r0c2",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "变化是搏出量增加时，脉压是{{脉压增大}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "bp-r1c1",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "变化是心率增加时，血压是{{舒张压明显升高}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "bp-r1c2",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "变化是心率增加时，脉压是{{脉压减小}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "bp-r2c1",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "变化是外周阻力增加时，血压是{{舒张压明显升高}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "bp-r2c2",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "变化是外周阻力增加时，脉压是{{脉压减小}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "bp-r3c1",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "变化是大动脉顺应性降低时，血压是{{收缩压升高、舒张压可降低}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "bp-r3c2",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "变化是大动脉顺应性降低时，脉压是{{脉压明显增大}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "bp-r4c1",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "变化是大失血时，血压是{{收缩压和舒张压都下降}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "bp-r4c2",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "变化是大失血时，脉压是{{脉压变小}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "dbp",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "一般情况下，影响舒张压的主要因素是{{外周阻力}}。搏出量主要影响{{收缩压}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "cvp",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "中心静脉压是右心房和胸腔内大静脉的血压，正常约{{4～12}} cmH2O。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "venous",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "list",
+    "prompt": "使静脉回心血量增加的情况",
+    "items": [
+      "体循环平均充盈压升高",
+      "心肌收缩力增强",
+      "骨骼肌挤压",
+      "吸气"
+    ],
+    "note": "直立时回心血量减少。呼气时回心血量减少。",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "vent-power",
+    "block": "生理",
+    "chapter": "呼吸",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "肺通气的直接动力是肺泡与外界的{{压力差}}。原动力是{{呼吸肌}}的收缩和舒张。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "internal",
+    "block": "生理",
+    "chapter": "呼吸",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "内呼吸是组织毛细血管血液与{{组织细胞}}之间的气体交换。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "lung-table",
+    "block": "生理",
+    "chapter": "呼吸",
+    "day": 10,
+    "type": "table",
+    "caption": "肺容积和肺容量的常用数值。",
+    "headers": [
+      "指标",
+      "大约数值"
+    ],
+    "rows": [
+      [
+        "潮气量",
+        "500 ml"
+      ],
+      [
+        "补吸气量",
+        "1500～2000 ml"
+      ],
+      [
+        "补呼气量",
+        "900～1200 ml"
+      ],
+      [
+        "余气量",
+        "1000～1500 ml"
+      ],
+      [
+        "功能余气量",
+        "约 2500 ml"
+      ],
+      [
+        "肺活量（男）",
+        "约 3500 ml"
+      ],
+      [
+        "肺总量（男）",
+        "约 5000 ml"
+      ]
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "lung-r0c1",
+    "block": "生理",
+    "chapter": "呼吸",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "指标是潮气量时，大约数值是{{500 ml}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "lung-r1c1",
+    "block": "生理",
+    "chapter": "呼吸",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "指标是补吸气量时，大约数值是{{1500～2000 ml}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "lung-r2c1",
+    "block": "生理",
+    "chapter": "呼吸",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "指标是补呼气量时，大约数值是{{900～1200 ml}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "lung-r3c1",
+    "block": "生理",
+    "chapter": "呼吸",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "指标是余气量时，大约数值是{{1000～1500 ml}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "lung-r4c1",
+    "block": "生理",
+    "chapter": "呼吸",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "指标是功能余气量时，大约数值是{{约 2500 ml}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "lung-r5c1",
+    "block": "生理",
+    "chapter": "呼吸",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "指标是肺活量（男）时，大约数值是{{约 3500 ml}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "lung-r6c1",
+    "block": "生理",
+    "chapter": "呼吸",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "指标是肺总量（男）时，大约数值是{{约 5000 ml}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "vc",
+    "block": "生理",
+    "chapter": "呼吸",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "肺活量等于最大吸气后能呼出的最大气量，反映一次通气的最大能力。肺总量等于肺活量加{{余气量}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "frc",
+    "block": "生理",
+    "chapter": "呼吸",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "平静呼气末仍留在肺里的气量是{{功能余气量}}。最大呼气末仍留着、呼不出来的是{{余气量}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "alveolar",
+    "block": "生理",
+    "chapter": "呼吸",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "肺泡通气量等于（潮气量减去{{无效腔气量}}）乘以呼吸频率。深而慢的呼吸可以{{增加}}肺泡通气量。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "curve",
+    "block": "生理",
+    "chapter": "呼吸",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "氧解离曲线表示 PO2 与血红蛋白氧饱和度的关系，呈{{S}}形。PCO2 升高、pH 下降、温度升高、2,3-DPG 增多，曲线{{右移}}。",
+    "note": "讲义把左移的温度写成了上升，按规律温度下降才左移。",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "chem-table",
+    "block": "生理",
+    "chapter": "呼吸",
+    "day": 10,
+    "type": "table",
+    "caption": "两类化学感受器。缺氧不直接兴奋中枢化学感受器。",
+    "headers": [
+      "感受器",
+      "部位",
+      "刺激",
+      "作用"
+    ],
+    "rows": [
+      [
+        "外周化学感受器",
+        "颈动脉体、主动脉体",
+        "H+、CO2升高，O2下降",
+        "低氧时驱动呼吸"
+      ],
+      [
+        "中枢化学感受器",
+        "延髓腹外侧",
+        "对H+和CO2敏感，对缺氧不敏感",
+        "调节脑脊液的H+"
+      ]
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "chem-r0c1",
+    "block": "生理",
+    "chapter": "呼吸",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "感受器是外周化学感受器时，部位是{{颈动脉体、主动脉体}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "chem-r0c2",
+    "block": "生理",
+    "chapter": "呼吸",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "感受器是外周化学感受器时，刺激是{{H+、CO2升高，O2下降}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "chem-r0c3",
+    "block": "生理",
+    "chapter": "呼吸",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "感受器是外周化学感受器时，作用是{{低氧时驱动呼吸}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "chem-r1c1",
+    "block": "生理",
+    "chapter": "呼吸",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "感受器是中枢化学感受器时，部位是{{延髓腹外侧}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "chem-r1c2",
+    "block": "生理",
+    "chapter": "呼吸",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "感受器是中枢化学感受器时，刺激是{{对H+和CO2敏感，对缺氧不敏感}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "chem-r1c3",
+    "block": "生理",
+    "chapter": "呼吸",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "感受器是中枢化学感受器时，作用是{{调节脑脊液的H+}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "saliva",
+    "block": "生理",
+    "chapter": "消化与能量",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "唾液近于中性，pH 约{{6.6～7.1}}，水分约占{{99%}}。消化淀粉的是唾液淀粉酶。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "gastric",
+    "block": "生理",
+    "chapter": "消化与能量",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "纯净胃液 pH 约{{0.9～1.5}}，每天约 1.5～2.5 L。主要成分有盐酸、胃蛋白酶原、黏液和{{内因子}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "stomach-move",
+    "block": "生理",
+    "chapter": "消化与能量",
+    "day": 11,
+    "type": "list",
+    "prompt": "胃的运动形式",
+    "items": [
+      "容受性舒张",
+      "紧张性收缩",
+      "蠕动"
+    ],
+    "note": "分节运动是小肠的，不是胃的。",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "pancreas",
+    "block": "生理",
+    "chapter": "消化与能量",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "胰液是消化力{{最强}}的消化液，pH 约{{7.8～8.4}}。HCO3- 由小导管细胞分泌。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "trypsin",
+    "block": "生理",
+    "chapter": "消化与能量",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "胰蛋白酶原被小肠的{{肠致活酶}}激活。胰蛋白酶再激活糜蛋白酶原。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "gut-absorb",
+    "block": "生理",
+    "chapter": "消化与能量",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "糖要分解成{{单糖}}、蛋白质分解成{{氨基酸}}后才主要由小肠吸收。脂肪以{{淋巴}}途径为主。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "b12-fe",
+    "block": "生理",
+    "chapter": "消化与能量",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "维生素 B12 在{{回肠}}吸收。铁主要在{{十二指肠}}吸收。大部分水和酒精在{{胃}}吸收。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "bmr",
+    "block": "生理",
+    "chapter": "消化与能量",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "测基础代谢率要清醒静卧，餐后{{12～14}}小时，室温{{20～25}}℃，不能在睡眠中测。临床上用来辅助判断{{甲状腺}}功能。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "temp-table",
+    "block": "生理",
+    "chapter": "消化与能量",
+    "day": 11,
+    "type": "table",
+    "caption": "三处体温。直肠温度计要插入 6 cm 以上。",
+    "headers": [
+      "部位",
+      "正常范围"
+    ],
+    "rows": [
+      [
+        "直肠",
+        "36.9～37.9℃"
+      ],
+      [
+        "口腔",
+        "36.7～37.7℃"
+      ],
+      [
+        "腋窝",
+        "36.0～37.4℃"
+      ]
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "temp-r0c1",
+    "block": "生理",
+    "chapter": "消化与能量",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "部位是直肠时，正常范围是{{36.9～37.9℃}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "temp-r1c1",
+    "block": "生理",
+    "chapter": "消化与能量",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "部位是口腔时，正常范围是{{36.7～37.7℃}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "temp-r2c1",
+    "block": "生理",
+    "chapter": "消化与能量",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "部位是腋窝时，正常范围是{{36.0～37.4℃}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "temp-day",
+    "block": "生理",
+    "chapter": "消化与能量",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "体温清晨{{2～6时}}最低，午后{{1～6时}}最高，昼夜波动一般不超过 1℃。女性{{排卵日}}体温最低。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "heat-loss",
+    "block": "生理",
+    "chapter": "消化与能量",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "环境温度高于皮肤、达到 39℃ 时，散热主要靠{{蒸发}}。辐射、传导、对流都要求皮温高于环境温度。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "heat-ways",
+    "block": "生理",
+    "chapter": "消化与能量",
+    "day": 11,
+    "type": "list",
+    "prompt": "四种散热方式",
+    "items": [
+      "辐射",
+      "传导",
+      "对流",
+      "蒸发"
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "nephron",
+    "block": "生理",
+    "chapter": "尿生成",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "尿生成的基本功能单位是{{肾单位}}，它和{{集合管}}一起完成尿生成。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "filter",
+    "block": "生理",
+    "chapter": "尿生成",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "滤过膜由毛细血管内皮、{{基膜}}和肾小囊脏层{{足细胞}}构成。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "efp",
+    "block": "生理",
+    "chapter": "尿生成",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "有效滤过压＝肾小球毛细血管血压－（血浆胶体渗透压＋{{肾小囊内压}}）。",
+    "note": "囊内液胶体渗透压通常很低，讲义的简化公式不含它。",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "gfr-auto",
+    "block": "生理",
+    "chapter": "尿生成",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "动脉血压在{{70～180}} mmHg 时，肾的自身调节使肾小球滤过率基本不变。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "stone",
+    "block": "生理",
+    "chapter": "尿生成",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "输尿管结石使囊内压{{升高}}，有效滤过压和滤过率{{降低}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "saline",
+    "block": "生理",
+    "chapter": "尿生成",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "静脉快速输入大量生理盐水，血浆胶体渗透压{{下降}}，肾小球滤过率{{增加}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "reabs",
+    "block": "生理",
+    "chapter": "尿生成",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "葡萄糖和氨基酸在{{近端小管}}几乎 100% 重吸收。Na+ 在近端小管重吸收约{{65%～70%}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "osm-diuresis",
+    "block": "生理",
+    "chapter": "尿生成",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "小管液溶质增多、妨碍水重吸收而引起的利尿，叫{{渗透性利尿}}。糖尿病多尿和甘露醇利尿属于这一类。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "tubule-balance",
+    "block": "生理",
+    "chapter": "尿生成",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "球管平衡的意义是保持{{尿量}}和{{尿钠}}相对稳定。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "adh",
+    "block": "生理",
+    "chapter": "尿生成",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "调节血管升压素最重要的因素是血浆{{晶体渗透压}}。大量出汗使晶体渗透压升高，血管升压素{{增加}}，尿量减少。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "water-diuresis",
+    "block": "生理",
+    "chapter": "尿生成",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "大量饮清水后尿量明显增加，叫{{水利尿}}。喝同样多的生理盐水{{不会}}出现同样明显的尿量增加。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "volume",
+    "block": "生理",
+    "chapter": "尿生成",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "循环血量减少时，心肺感受器经迷走神经对血管升压素的抑制{{减弱}}，所以血管升压素释放{{增加}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "reflex-type",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "非条件反射是先天的、由{{低位}}中枢完成。条件反射经过后天学习，中枢在{{高位}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "synapse",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "list",
+    "prompt": "中枢兴奋传递的特点",
+    "items": [
+      "单向传递",
+      "中枢延搁",
+      "可以总和",
+      "兴奋节律可以改变",
+      "有后发放",
+      "对内环境变化敏感、容易疲劳"
+    ],
+    "note": "突触容易疲劳，与递质耗竭有关。",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "proj-table",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "table",
+    "caption": "两个上行投射系统。",
+    "headers": [
+      "系统",
+      "投射",
+      "作用"
+    ],
+    "rows": [
+      [
+        "特异投射",
+        "点对点到特定皮层",
+        "产生特定感觉"
+      ],
+      [
+        "非特异投射",
+        "经脑干网状结构弥散投射",
+        "维持和改变皮层觉醒"
+      ]
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "proj-r0c1",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "系统是特异投射时，投射是{{点对点到特定皮层}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "proj-r0c2",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "系统是特异投射时，作用是{{产生特定感觉}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "proj-r1c1",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "系统是非特异投射时，投射是{{经脑干网状结构弥散投射}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "proj-r1c2",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "系统是非特异投射时，作用是{{维持和改变皮层觉醒}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "light-ref",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "光照一侧眼，两侧瞳孔都缩小，叫{{互感性对光反射}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "rod",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "视杆细胞负责暗视觉，不能辨色。维生素 A 不足影响视紫红质再生，引起{{夜盲症}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "cone",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "视锥细胞负责明视觉，能{{辨色}}，分辨率高，对光的敏感度较低。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "hear-hz",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "人耳能听的声波大约{{20～20000}} Hz。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "shock",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "脊髓与高位中枢离断后，断面以下的反射暂时消失，叫{{脊休克}}。表现包括肌张力低下、血压下降、尿潴留。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "stretch-table",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "table",
+    "caption": "两种牵张反射。",
+    "headers": [
+      "类型",
+      "刺激",
+      "突触",
+      "意义"
+    ],
+    "rows": [
+      [
+        "腱反射",
+        "快速牵拉",
+        "单突触",
+        "膝反射、跟腱反射"
+      ],
+      [
+        "肌紧张",
+        "缓慢持续牵拉",
+        "多突触",
+        "维持姿势的最基本反射"
+      ]
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "stretch-r0c1",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "类型是腱反射时，刺激是{{快速牵拉}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "stretch-r0c2",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "类型是腱反射时，突触是{{单突触}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "stretch-r0c3",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "类型是腱反射时，意义是{{膝反射、跟腱反射}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "stretch-r1c1",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "类型是肌紧张时，刺激是{{缓慢持续牵拉}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "stretch-r1c2",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "类型是肌紧张时，突触是{{多突触}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "stretch-r1c3",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "类型是肌紧张时，意义是{{维持姿势的最基本反射}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "decerebrate",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "在中脑上、下丘之间切断脑干，动物四肢伸直、角弓反张，叫{{去大脑僵直}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "ans-table",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "table",
+    "caption": "交感和副交感。盖住后两列。",
+    "headers": [
+      "部位",
+      "交感神经",
+      "副交感神经"
+    ],
+    "rows": [
+      [
+        "心",
+        "心率加快、收缩增强",
+        "心率减慢"
+      ],
+      [
+        "支气管",
+        "平滑肌舒张",
+        "平滑肌收缩、黏液增多"
+      ],
+      [
+        "消化",
+        "蠕动减弱、括约肌收缩",
+        "蠕动增强、括约肌舒张"
+      ],
+      [
+        "膀胱",
+        "逼尿肌舒张、括约肌收缩",
+        "逼尿肌收缩、括约肌舒张"
+      ],
+      [
+        "瞳孔",
+        "扩大",
+        "缩小"
+      ],
+      [
+        "血糖",
+        "升高",
+        "降低"
+      ]
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "ans-r0c1",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "部位是心时，交感神经是{{心率加快、收缩增强}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "ans-r0c2",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "部位是心时，副交感神经是{{心率减慢}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "ans-r1c1",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "部位是支气管时，交感神经是{{平滑肌舒张}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "ans-r1c2",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "部位是支气管时，副交感神经是{{平滑肌收缩、黏液增多}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "ans-r2c1",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "部位是消化时，交感神经是{{蠕动减弱、括约肌收缩}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "ans-r2c2",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "部位是消化时，副交感神经是{{蠕动增强、括约肌舒张}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "ans-r3c1",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "部位是膀胱时，交感神经是{{逼尿肌舒张、括约肌收缩}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "ans-r3c2",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "部位是膀胱时，副交感神经是{{逼尿肌收缩、括约肌舒张}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "ans-r4c1",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "部位是瞳孔时，交感神经是{{扩大}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "ans-r4c2",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "部位是瞳孔时，副交感神经是{{缩小}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "ans-r5c1",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "部位是血糖时，交感神经是{{升高}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "ans-r5c2",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "部位是血糖时，副交感神经是{{降低}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "sweat",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "竖毛肌收缩和汗腺分泌由{{交感}}神经支配。骨骼肌血管舒张时，交感节后释放的是{{乙酰胆碱}}，作用于 M 受体。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "hypothalamus",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "下丘脑调节体温、水平衡、摄食和饮水、情绪、内分泌和{{生物节律}}。延髓因支配心和呼吸等，称为{{生命中枢}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "endo-exo",
+    "block": "生理",
+    "chapter": "内分泌",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "内分泌腺{{没有}}导管，分泌激素。外分泌腺有导管，如胰腺分泌胰液。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "trophic",
+    "block": "生理",
+    "chapter": "内分泌",
+    "day": 11,
+    "type": "list",
+    "prompt": "腺垂体的促激素",
+    "items": [
+      "促甲状腺激素 TSH",
+      "促肾上腺皮质激素 ACTH",
+      "卵泡刺激素 FSH",
+      "黄体生成素 LH"
+    ],
+    "note": "生长激素和催乳素直接作用于靶组织，不叫促激素。",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "gh",
+    "block": "生理",
+    "chapter": "内分泌",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "幼年生长激素过少是{{侏儒症}}，过多是{{巨人症}}。成年后过多是{{肢端肥大症}}。呆小症与生长激素无关，是{{甲状腺}}激素不足。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "gh-sugar",
+    "block": "生理",
+    "chapter": "内分泌",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "生长激素抑制外周组织利用葡萄糖，使血糖{{升高}}，并促进脂肪分解。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "adh-where",
+    "block": "生理",
+    "chapter": "内分泌",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "血管升压素和缩宫素在下丘脑{{视上核}}和{{室旁核}}合成，储存在{{神经垂体}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "adh-act",
+    "block": "生理",
+    "chapter": "内分泌",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "生理量的血管升压素促进肾重吸收{{水}}，使尿浓缩。大量释放时才使血管广泛收缩。调节它最早最强的是血浆{{晶体渗透压}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "th-store",
+    "block": "生理",
+    "chapter": "内分泌",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "甲状腺是唯一把激素大量存在{{细胞外}}的内分泌腺。血中有活性的形式以{{T4}}储备为主。滤泡旁细胞分泌{{降钙素}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "th-meta",
+    "block": "生理",
+    "chapter": "内分泌",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "甲状腺激素增加产热。甲亢基础代谢率{{升高}}、怕热多汗。生理量促进蛋白质{{合成}}。对{{脑}}和长骨发育特别重要。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "ca-table",
+    "block": "生理",
+    "chapter": "内分泌",
+    "day": 11,
+    "type": "table",
+    "caption": "三种钙磷调节激素。降钙素全降，钙三醇全升。",
+    "headers": [
+      "激素",
+      "来源",
+      "作用"
+    ],
+    "rows": [
+      [
+        "甲状旁腺激素",
+        "甲状旁腺主细胞",
+        "升高血钙、降低血磷"
+      ],
+      [
+        "钙三醇",
+        "活性维生素D",
+        "血钙和血磷都升高"
+      ],
+      [
+        "降钙素",
+        "甲状腺滤泡旁细胞",
+        "血钙和血磷都降低"
+      ]
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "ca-r0c1",
+    "block": "生理",
+    "chapter": "内分泌",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "激素是甲状旁腺激素时，来源是{{甲状旁腺主细胞}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "ca-r0c2",
+    "block": "生理",
+    "chapter": "内分泌",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "激素是甲状旁腺激素时，作用是{{升高血钙、降低血磷}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "ca-r1c1",
+    "block": "生理",
+    "chapter": "内分泌",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "激素是钙三醇时，来源是{{活性维生素D}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "ca-r1c2",
+    "block": "生理",
+    "chapter": "内分泌",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "激素是钙三醇时，作用是{{血钙和血磷都升高}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "ca-r2c1",
+    "block": "生理",
+    "chapter": "内分泌",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "激素是降钙素时，来源是{{甲状腺滤泡旁细胞}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "ca-r2c2",
+    "block": "生理",
+    "chapter": "内分泌",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "激素是降钙素时，作用是{{血钙和血磷都降低}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "islet",
+    "block": "生理",
+    "chapter": "内分泌",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "胰岛中分泌胰岛素的是{{β}}细胞，约占 60%～70%。分泌胰高血糖素的是{{α}}细胞。分泌生长抑素的是{{δ}}细胞。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "insulin",
+    "block": "生理",
+    "chapter": "内分泌",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "胰岛素是唯一{{降低}}血糖的激素。调节它分泌最重要的因素是{{血糖}}水平。它还促进脂肪和蛋白质合成，促进 K+ 进入细胞。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "cortex-zone",
+    "block": "生理",
+    "chapter": "内分泌",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "肾上腺皮质由外向内是{{球状带}}、{{束状带}}、{{网状带}}，分别与盐皮质激素、糖皮质激素和性激素对应。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "gc-sugar",
+    "block": "生理",
+    "chapter": "内分泌",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "糖皮质激素促进糖异生、抑制组织利用葡萄糖，使血糖{{升高}}，并有抗胰岛素作用。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "gc-blood",
+    "block": "生理",
+    "chapter": "内分泌",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "糖皮质激素使红细胞、血小板和中性粒细胞{{增多}}，使淋巴细胞和嗜酸性粒细胞{{减少}}。",
+    "note": "口诀：红中白多，淋巴嗜酸少。",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "gc-permit",
+    "block": "生理",
+    "chapter": "内分泌",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "糖皮质激素的允许作用是增强血管平滑肌对{{儿茶酚胺}}的敏感性，从而维持血压。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "gc-rhythm",
+    "block": "生理",
+    "chapter": "内分泌",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "糖皮质激素分泌有日节律，{{觉醒起床}}前后进入高峰。它还促进胃酸和胃蛋白酶分泌。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "reflex-arc",
+    "block": "生理",
+    "chapter": "细胞",
+    "day": 9,
+    "type": "list",
+    "prompt": "反射弧五个部分",
+    "items": [
+      "感受器",
+      "传入神经",
+      "神经中枢",
+      "传出神经",
+      "效应器"
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "humor-table",
+    "block": "生理",
+    "chapter": "细胞",
+    "day": 9,
+    "type": "table",
+    "caption": "体液调节的三种方式。",
+    "headers": [
+      "方式",
+      "路径",
+      "例子"
+    ],
+    "rows": [
+      [
+        "远距分泌",
+        "经血液到远处靶细胞",
+        "甲状腺素"
+      ],
+      [
+        "旁分泌",
+        "经组织液到邻近细胞",
+        "胰岛内的生长抑素"
+      ],
+      [
+        "神经内分泌",
+        "神经元释放入血",
+        "血管升压素"
+      ]
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "humor-r0c1",
+    "block": "生理",
+    "chapter": "细胞",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "方式是远距分泌时，路径是{{经血液到远处靶细胞}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "humor-r0c2",
+    "block": "生理",
+    "chapter": "细胞",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "方式是远距分泌时，例子是{{甲状腺素}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "humor-r1c1",
+    "block": "生理",
+    "chapter": "细胞",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "方式是旁分泌时，路径是{{经组织液到邻近细胞}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "humor-r1c2",
+    "block": "生理",
+    "chapter": "细胞",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "方式是旁分泌时，例子是{{胰岛内的生长抑素}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "humor-r2c1",
+    "block": "生理",
+    "chapter": "细胞",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "方式是神经内分泌时，路径是{{神经元释放入血}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "humor-r2c2",
+    "block": "生理",
+    "chapter": "细胞",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "方式是神经内分泌时，例子是{{血管升压素}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "simple-list",
+    "block": "生理",
+    "chapter": "细胞",
+    "day": 9,
+    "type": "list",
+    "prompt": "可经单纯扩散的物质",
+    "items": [
+      "O2",
+      "CO2",
+      "N2",
+      "类固醇激素",
+      "乙醇",
+      "尿素",
+      "甘油",
+      "水"
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "depol",
+    "block": "生理",
+    "chapter": "细胞",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "静息电位减小叫{{去极化}}。动作电位升支是钠内流造成的去极化，复极是{{钾外流}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "after-potential",
+    "block": "生理",
+    "chapter": "细胞",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "负后电位的后半段对应兴奋性的{{超常期}}。正后电位对应{{低常期}}。绝对不应期兴奋性为{{零}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "plt-char",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "list",
+    "prompt": "血小板的生理特性",
+    "items": [
+      "黏附",
+      "释放",
+      "聚集",
+      "收缩",
+      "吸附"
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "rbc-job",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "运输 O2 和 CO2 的主要血细胞是{{红细胞}}。白细胞总数是（{{4.0～10.0}}）×10^9/L。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "hemolysis",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "红细胞在{{0.9%}} NaCl 中保持正常形态。渗透脆性是指在{{低渗}}盐溶液中膨胀破裂的特性。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "buffers",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "list",
+    "prompt": "血浆里的三对缓冲物质",
+    "items": [
+      "NaHCO3/H2CO3",
+      "蛋白质钠盐/蛋白质",
+      "Na2HPO4/NaH2PO4"
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "rh-rate",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "我国人群 Rh 阳性约占{{99%}}，Rh 阴性约占{{1%}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "agglutination",
+    "block": "生理",
+    "chapter": "血液",
+    "day": 9,
+    "type": "cloze",
+    "prompt": "血型指的是红细胞膜上的{{抗原}}。红细胞凝集的本质是{{抗原抗体}}反应。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "reserve",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "心力储备包括{{搏出量}}储备和{{心率}}储备，可以用心脏的最大输出量表示。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "index",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "心指数是{{心输出量}}与{{体表面积}}的比值。女性心输出量比男性低约{{10%}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "myo-rp",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "list",
+    "prompt": "心肌兴奋性周期的三段",
+    "items": [
+      "有效不应期：含绝对不应期和局部反应期",
+      "相对不应期：阈上刺激才能引起可扩布兴奋",
+      "超常期：阈下刺激即可引起动作电位"
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "work-rp",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "心室肌静息电位约{{－90～－80 mV}}，主要由{{K+}}外流形成。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "nodal-phases",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "窦房结动作电位只有{{0、3、4}}期，没有 1 期和 2 期。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "vr-down",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "list",
+    "prompt": "使回心血量减少的情况",
+    "items": [
+      "心肌收缩力减弱",
+      "呼气",
+      "由卧位变为直立"
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "elderly-bp",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "老年人大动脉弹性下降时，收缩压{{升高}}、舒张压可{{降低}}，脉压{{明显增大}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "bleed-bp",
+    "block": "生理",
+    "chapter": "循环",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "大失血后收缩压和舒张压都{{下降}}。搏出量增加时升高更明显的是{{收缩压}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "left-shift",
+    "block": "生理",
+    "chapter": "呼吸",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "氧解离曲线左移见于 PCO2 {{下降}}、pH {{升高}}、温度{{下降}}、2,3-DPG {{减少}}。",
+    "note": "右移则相反：PCO2、H+、温度、2,3-DPG 都升高。",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "minute-vent",
+    "block": "生理",
+    "chapter": "呼吸",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "每分肺通气量等于{{潮气量}}乘以{{呼吸频率}}。它包含无效腔气，不等于肺泡通气量。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "irv",
+    "block": "生理",
+    "chapter": "呼吸",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "补吸气量是平静吸气末再尽力吸入的气量。补呼气量是平静{{呼气}}末再尽力呼出的气量。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "fvc",
+    "block": "生理",
+    "chapter": "呼吸",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "用力肺活量是最大吸气后尽力尽快呼出的最大气量，数值稍{{低于}}肺活量。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "chem-speed",
+    "block": "生理",
+    "chapter": "呼吸",
+    "day": 10,
+    "type": "cloze",
+    "prompt": "外周化学感受器对 PaCO2 的反应较{{快}}，中枢化学感受器较{{慢}}，而且中枢感受器对{{缺氧}}不敏感。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "gastric-glands",
+    "block": "生理",
+    "chapter": "消化与能量",
+    "day": 11,
+    "type": "list",
+    "prompt": "胃黏膜的三种外分泌腺",
+    "items": [
+      "贲门腺",
+      "泌酸腺",
+      "幽门腺"
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "gastric-endo",
+    "block": "生理",
+    "chapter": "消化与能量",
+    "day": 11,
+    "type": "list",
+    "prompt": "胃黏膜常见的内分泌细胞",
+    "items": [
+      "G细胞",
+      "δ细胞",
+      "肠嗜铬样细胞"
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "pancreatic-enzymes",
+    "block": "生理",
+    "chapter": "消化与能量",
+    "day": 11,
+    "type": "list",
+    "prompt": "胰液里三类消化酶及产物",
+    "items": [
+      "胰淀粉酶：糊精、麦芽糖",
+      "胰脂肪酶：脂肪酸、一酰甘油和甘油",
+      "胰蛋白酶和糜蛋白酶：消化蛋白质"
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "hco3",
+    "block": "生理",
+    "chapter": "消化与能量",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "胰液里的 HCO3- 由小导管细胞分泌，细胞内的{{碳酸酐酶}}使 CO2 水化。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "si-main",
+    "block": "生理",
+    "chapter": "消化与能量",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "整个消化过程中最重要的阶段在{{小肠}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "bmr-cond",
+    "block": "生理",
+    "chapter": "消化与能量",
+    "day": 11,
+    "type": "list",
+    "prompt": "测定基础代谢率的条件",
+    "items": [
+      "清醒",
+      "静卧、无肌紧张",
+      "至少两小时无剧烈运动",
+      "无精神紧张",
+      "餐后12～14小时",
+      "室温20～25℃"
+    ],
+    "note": "不是睡眠状态。",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "temp-sex",
+    "block": "生理",
+    "chapter": "消化与能量",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "体温女性高于男性。儿童和青少年偏{{高}}，老年人偏{{低}}。剧烈运动时波动可以超过 1℃。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "evap",
+    "block": "生理",
+    "chapter": "消化与能量",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "皮温高于环境温度时，不感蒸发和有感蒸发都能散热；皮温不高于环境时，主要靠{{可感蒸发}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "reabs-map-table",
+    "block": "生理",
+    "chapter": "尿生成",
+    "day": 11,
+    "type": "table",
+    "caption": "主要物质的重吸收部位。",
+    "headers": [
+      "物质",
+      "主要部位"
+    ],
+    "rows": [
+      [
+        "Na+、Cl-",
+        "近端小管约65%～70%"
+      ],
+      [
+        "葡萄糖、氨基酸",
+        "近端小管100%"
+      ],
+      [
+        "HCO3-",
+        "近端小管约80%"
+      ],
+      [
+        "水",
+        "近端小管约65%～70%，髓袢约15%"
+      ],
+      [
+        "Ca2+",
+        "近端小管约70%"
+      ]
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "reabs-map-r0c1",
+    "block": "生理",
+    "chapter": "尿生成",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "物质是Na+、Cl-时，主要部位是{{近端小管约65%～70%}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "reabs-map-r1c1",
+    "block": "生理",
+    "chapter": "尿生成",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "物质是葡萄糖、氨基酸时，主要部位是{{近端小管100%}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "reabs-map-r2c1",
+    "block": "生理",
+    "chapter": "尿生成",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "物质是HCO3-时，主要部位是{{近端小管约80%}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "reabs-map-r3c1",
+    "block": "生理",
+    "chapter": "尿生成",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "物质是水时，主要部位是{{近端小管约65%～70%，髓袢约15%}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "reabs-map-r4c1",
+    "block": "生理",
+    "chapter": "尿生成",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "物质是Ca2+时，主要部位是{{近端小管约70%}}",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "rpf",
+    "block": "生理",
+    "chapter": "尿生成",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "肾血浆流量增大时，滤过平衡点向出球小动脉端移动，有效滤过面积增大，肾小球滤过率{{增加}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "capsule-colloid",
+    "block": "生理",
+    "chapter": "尿生成",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "血浆胶体渗透压下降使有效滤过压{{增高}}。囊内压增高使有效滤过压{{降低}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "specific",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "特异投射是点对点，产生{{特定感觉}}，也是非特异投射冲动的来源。非特异投射维持皮层的{{觉醒}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "rhodopsin",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "视紫红质的光化学反应可逆，在暗处可以再合成。长期缺{{维生素A}}会引起夜盲。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "spinal-visceral",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "list",
+    "prompt": "脊髓能完成的内脏反射",
+    "items": [
+      "血管张力反射",
+      "发汗反射",
+      "排尿反射",
+      "排便反射",
+      "阴茎勃起反射"
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "medulla-life",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "延髓的自主神经传出支配心、支气管、喉、食管、胃、胰腺、肝和{{小肠}}。所以延髓称为生命中枢。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "sym-gut",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "交感神经使胃肠蠕动{{减弱}}、括约肌{{收缩}}，唾液{{黏稠}}。副交感神经使支气管平滑肌{{收缩}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "sym-bladder",
+    "block": "生理",
+    "chapter": "神经功能",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "交感神经使逼尿肌{{舒张}}、尿道括约肌收缩。副交感神经使逼尿肌{{收缩}}、括约肌舒张。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "pituitary-direct",
+    "block": "生理",
+    "chapter": "内分泌",
+    "day": 11,
+    "type": "list",
+    "prompt": "腺垂体里直接作用于靶组织、不通过外周靶腺的激素",
+    "items": [
+      "生长激素",
+      "催乳素"
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "th-actions",
+    "block": "生理",
+    "chapter": "内分泌",
+    "day": 11,
+    "type": "list",
+    "prompt": "甲状腺激素要记住的作用",
+    "items": [
+      "增加产热和基础氧耗",
+      "生理量促进蛋白质合成",
+      "促进胆固醇降解多于合成",
+      "对脑和长骨发育特别重要",
+      "缺乏时儿童为呆小症，成人为黏液性水肿"
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "insulin-acts",
+    "block": "生理",
+    "chapter": "内分泌",
+    "day": 11,
+    "type": "list",
+    "prompt": "胰岛素的作用",
+    "items": [
+      "降低血糖",
+      "促进脂肪合成、抑制脂肪分解",
+      "促进蛋白质合成",
+      "促进钾进入细胞",
+      "与生长激素协同促进生长"
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "glucagon-cell",
+    "block": "生理",
+    "chapter": "内分泌",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "胰高血糖素由胰岛{{α}}细胞分泌，约占胰岛细胞的{{25%}}。胰岛素细胞占{{60%～70%}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "gc-acts",
+    "block": "生理",
+    "chapter": "内分泌",
+    "day": 11,
+    "type": "list",
+    "prompt": "糖皮质激素的主要作用",
+    "items": [
+      "升高血糖",
+      "促进肝外组织蛋白质分解",
+      "允许作用：提高血管对儿茶酚胺的敏感性",
+      "应激时分泌增加",
+      "促进胃酸和胃蛋白酶",
+      "醒后不久达到分泌高峰"
+    ],
+    "note": "",
+    "source": "基础医学·生理学"
+  },
+  {
+    "id": "myxedema",
+    "block": "生理",
+    "chapter": "内分泌",
+    "day": 11,
+    "type": "cloze",
+    "prompt": "成人甲状腺功能减退的典型表现是{{黏液性水肿}}。儿童甲状腺激素不足、智力差且身材矮小，叫{{呆小症}}。",
+    "note": "",
+    "source": "基础医学·生理学"
+  }
+]

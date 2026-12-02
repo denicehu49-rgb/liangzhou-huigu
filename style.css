@@ -1,0 +1,277 @@
+:root {
+  color-scheme: light;
+  --ink: #1a1a1a;
+  --muted: #5c584f;
+  --line: #d9d3c5;
+  --paper: #f7f3ea;
+  --card: #fffdf8;
+  --again: #9c2f2f;
+  --hard: #8a5a12;
+  --good: #1f6b45;
+  --mark: #efe2c0;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: "Source Han Serif SC", "Noto Serif SC", "Songti SC", "SimSun", serif;
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+button, select, textarea, input {
+  font: inherit;
+}
+
+a { color: inherit; }
+
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  background: var(--paper);
+  border-bottom: 1px solid var(--ink);
+  padding: 12px 18px 10px;
+}
+
+.top-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+h1 {
+  font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 22px;
+  line-height: 1.3;
+  margin: 0;
+  font-weight: 700;
+}
+
+h1 a { text-decoration: none; }
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 15px;
+}
+
+.nav a { text-decoration: none; border-bottom: 1px solid var(--ink); }
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-top: 10px;
+  font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 15px;
+}
+
+select, .ghost {
+  background: var(--card);
+  color: var(--ink);
+  border: 1px solid var(--ink);
+  padding: 6px 8px;
+}
+
+.ghost { cursor: pointer; }
+
+.filters { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.filters button, .grades button, .reveal-btn {
+  cursor: pointer;
+  border: 1px solid var(--ink);
+  background: transparent;
+  padding: 6px 10px;
+}
+
+.filters button[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.wrap {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 18px 18px 80px;
+}
+
+.meta {
+  color: var(--muted);
+  font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 14px;
+  margin: 0 0 8px;
+}
+
+.progress {
+  height: 4px;
+  background: var(--line);
+  margin: 8px 0 16px;
+}
+
+.progress span {
+  display: block;
+  height: 100%;
+  background: var(--ink);
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--ink);
+  padding: 18px 18px 16px;
+  min-height: 220px;
+}
+
+.kicker {
+  font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  margin: 0 0 10px;
+}
+
+.prompt { margin: 0; }
+
+.blank {
+  display: inline-block;
+  min-width: 4.2em;
+  margin: 0 0.15em;
+  padding: 0 0.35em 0.05em;
+  border-bottom: 1.5px solid var(--ink);
+  background: var(--mark);
+  cursor: pointer;
+  text-align: center;
+  line-height: 1.35;
+}
+
+.blank[data-open="0"] { color: transparent; user-select: none; }
+
+.blank[data-open="1"] { color: var(--ink); font-weight: 700; }
+
+.note {
+  margin: 14px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 16px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 8px 0 0;
+  font-size: 16px;
+}
+
+th, td {
+  border: 1px solid var(--ink);
+  padding: 6px 8px;
+  vertical-align: top;
+  text-align: left;
+}
+
+th {
+  font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-weight: 700;
+  background: #f3ecdc;
+}
+
+td.hidable { cursor: pointer; background: var(--mark); }
+td.hidable[data-open="0"] { color: transparent; user-select: none; }
+td.hidable[data-open="1"] { color: var(--ink); font-weight: 700; background: transparent; }
+
+ol.recall { margin: 8px 0 0; padding-left: 1.4em; }
+ol.recall li { margin: 4px 0; }
+ol.recall li[data-open="0"] { color: transparent; user-select: none; background: var(--mark); }
+ol.recall li[data-open="1"] { color: var(--ink); }
+
+.stem { white-space: pre-wrap; margin: 0 0 12px; }
+
+.qa { margin: 0 0 12px; }
+.qa p { margin: 0 0 6px; }
+
+textarea {
+  width: 100%;
+  min-height: 72px;
+  border: 1px solid var(--ink);
+  background: #fff;
+  padding: 8px;
+  resize: vertical;
+}
+
+.answer {
+  margin: 6px 0 0;
+  padding: 8px;
+  background: #f6f1e4;
+  border-left: 3px solid var(--ink);
+}
+
+.grades {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.grades button[data-grade="again"] { color: var(--again); border-color: var(--again); }
+.grades button[data-grade="hard"] { color: var(--hard); border-color: var(--hard); }
+.grades button[data-grade="good"] { color: var(--good); border-color: var(--good); }
+
+.grades button:hover { background: var(--ink); color: var(--paper); }
+
+.empty {
+  padding: 28px 8px;
+}
+
+.days { display: grid; gap: 12px; }
+
+.day {
+  background: var(--card);
+  border: 1px solid var(--ink);
+  padding: 12px 14px;
+}
+
+.day h2 {
+  font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 18px;
+  margin: 0 0 6px;
+}
+
+.day p { margin: 0 0 8px; }
+
+.day a.jump {
+  font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 15px;
+  text-decoration: none;
+  border-bottom: 1px solid var(--ink);
+}
+
+.count { color: var(--muted); font-size: 15px; }
+
+.timer {
+  font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  margin: 8px 0;
+}
+
+.keys {
+  color: var(--muted);
+  font-size: 14px;
+  font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+@media (max-width: 640px) {
+  body { font-size: 17px; }
+  .wrap { padding: 14px 12px 72px; }
+  .card { padding: 14px; }
+}

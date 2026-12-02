@@ -1,0 +1,3599 @@
+[
+  {
+    "id": "posture",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "标准解剖学姿势：身体直立，面向前方，两眼平视，两足{{并拢}}，足尖向前，掌心{{向前}}。",
+    "note": "两足分开是错的。",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "planes",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "矢状面分{{左右}}，冠状面分{{前后}}，水平面分{{上下}}。正中矢状面经过人体正中。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "axes",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "垂直轴与地平面垂直。矢状轴从{{腹侧到背侧}}。冠状轴是{{左右}}方向。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "medial",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "内侧和外侧以距{{正中矢状面}}远近为准。空腔器官离内腔近叫{{内}}，距体表近叫{{浅}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "bone-class-table",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "table",
+    "caption": "四种骨。肋骨是扁骨，不是长骨。",
+    "headers": [
+      "分类",
+      "特点",
+      "分布",
+      "例子"
+    ],
+    "rows": [
+      [
+        "长骨",
+        "一体两端，骨髓腔含骨髓",
+        "四肢",
+        "肱骨、股骨"
+      ],
+      [
+        "短骨",
+        "近似立方体，无骨髓腔",
+        "成群分布",
+        "腕骨、跗骨"
+      ],
+      [
+        "扁骨",
+        "板状，构成腔壁",
+        "头、胸",
+        "肋骨、颅盖骨"
+      ],
+      [
+        "不规则骨",
+        "形状不规则",
+        "颅底、脊柱",
+        "椎骨"
+      ]
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "bone-class-r0c1",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "分类是长骨时，特点是{{一体两端，骨髓腔含骨髓}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "bone-class-r0c2",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "分类是长骨时，分布是{{四肢}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "bone-class-r0c3",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "分类是长骨时，例子是{{肱骨、股骨}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "bone-class-r1c1",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "分类是短骨时，特点是{{近似立方体，无骨髓腔}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "bone-class-r1c2",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "分类是短骨时，分布是{{成群分布}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "bone-class-r1c3",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "分类是短骨时，例子是{{腕骨、跗骨}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "bone-class-r2c1",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "分类是扁骨时，特点是{{板状，构成腔壁}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "bone-class-r2c2",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "分类是扁骨时，分布是{{头、胸}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "bone-class-r2c3",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "分类是扁骨时，例子是{{肋骨、颅盖骨}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "bone-class-r3c1",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "分类是不规则骨时，特点是{{形状不规则}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "bone-class-r3c2",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "分类是不规则骨时，分布是{{颅底、脊柱}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "bone-class-r3c3",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "分类是不规则骨时，例子是{{椎骨}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "bone-parts",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "骨由{{骨质}}、{{骨膜}}和{{骨髓}}构成。骨密质在表面，骨松质的骨小梁顺着压力或张力方向排列。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "red-marrow",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "红骨髓有造血功能。椎骨、髂骨、肋骨、胸骨和长骨骨骺内{{终生}}有红骨髓。穿刺常选{{髂前上棘}}或髂后上棘。",
+    "note": "约 5 岁后骨干骨髓腔的红骨髓变成黄骨髓。骨膜在损伤后仍能恢复成骨功能。",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "vertebra-n",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "成人脊柱骨 26 块：颈椎{{7}}、胸椎{{12}}、腰椎{{5}}，再加骶骨 1 块、尾骨 1 块。肋骨{{12}}对。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "foramina",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "椎孔由椎体和椎弓围成，通过{{脊髓}}。椎间孔由相邻椎骨的{{上、下切迹}}围成，通过{{脊神经}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "lumbar",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "腰椎棘突宽厚、水平后伸，间隙较宽，临床上可在此做{{腰椎穿刺}}。胸椎棘突呈{{叠瓦状}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "sacrum",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "骶骨由{{5}}块骶椎融合。确定骶管裂孔的标志是{{骶角}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "sternal-angle",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "胸骨角平对第{{2}}肋，向后平对第{{4}}胸椎体下缘，也是左右主支气管分叉、上下纵隔交界的标志。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "ribs",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "第 1～7 对是{{真肋}}，第 8～10 对是{{假肋}}，第 11～12 对是{{浮肋}}。肋软骨终生{{不骨化}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "skull-n",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "脑颅骨{{8}}块，面颅骨{{15}}块。成对的脑颅骨是{{顶骨}}和{{颞骨}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "face-single",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "list",
+    "prompt": "不成对的面颅骨",
+    "items": [
+      "犁骨",
+      "舌骨",
+      "下颌骨"
+    ],
+    "note": "腭骨、鼻骨成对。",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "pterion",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "翼点是额、顶、颞、{{蝶}}骨汇合处，呈 H 形。内面有{{脑膜中动脉前支}}，骨折易形成{{硬膜外血肿}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "joint-types",
+    "block": "解剖",
+    "chapter": "关节与肌",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "直接连结包括纤维连结、软骨连结和骨性结合。关节属于{{间接}}连结。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "disc",
+    "block": "解剖",
+    "chapter": "关节与肌",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "椎间盘中央是{{髓核}}，周围是{{纤维环}}。纤维环破裂即椎间盘突出。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "long-lig",
+    "block": "解剖",
+    "chapter": "关节与肌",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "前纵韧带防止脊柱过度{{后伸}}和椎间盘向前脱出。后纵韧带限制脊柱过度{{前屈}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "flex-lig",
+    "block": "解剖",
+    "chapter": "关节与肌",
+    "day": 5,
+    "type": "list",
+    "prompt": "能限制脊柱过度前屈的韧带",
+    "items": [
+      "后纵韧带",
+      "黄韧带",
+      "棘间韧带",
+      "棘上韧带"
+    ],
+    "note": "前纵韧带限制的是过度后伸。",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "shoulder",
+    "block": "解剖",
+    "chapter": "关节与肌",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "肩关节由肱骨头和肩胛骨{{关节盂}}构成，是全身最灵活的关节，脱位以前{{下方}}多见。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "hip",
+    "block": "解剖",
+    "chapter": "关节与肌",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "髋关节由髋臼和股骨头构成。关节囊{{后下部}}薄弱，股骨头易向{{下方}}脱出。囊内有{{股骨头韧带}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "knee",
+    "block": "解剖",
+    "chapter": "关节与肌",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "膝关节由股骨下端、胫骨上端和{{髌骨}}构成，是人体最大最复杂的关节。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "acl",
+    "block": "解剖",
+    "chapter": "关节与肌",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "前交叉韧带在{{伸膝}}时最紧张，防止胫骨{{前移}}。后交叉韧带在{{屈膝}}时最紧张，防止胫骨{{后移}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "meniscus",
+    "block": "解剖",
+    "chapter": "关节与肌",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "内侧半月板较大，呈{{C}}形；外侧半月板较小，呈{{O}}形。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "trapezius",
+    "block": "解剖",
+    "chapter": "关节与肌",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "斜方肌瘫痪出现{{塌肩}}。前锯肌瘫痪出现{{翼状肩}}。背阔肌是全身最大的{{扁肌}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "quad",
+    "block": "解剖",
+    "chapter": "关节与肌",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "股四头肌是全身最大的肌，作用是屈髋和{{伸膝}}，由{{股神经}}支配。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "diaphragm",
+    "block": "解剖",
+    "chapter": "关节与肌",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "膈是主要呼吸肌，收缩帮助{{吸气}}。腔静脉孔约平第{{8}}胸椎，食管裂孔约平第{{10}}胸椎，主动脉裂孔约平第{{12}}胸椎。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "aortic-hiatus",
+    "block": "解剖",
+    "chapter": "关节与肌",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "主动脉裂孔通过主动脉和{{胸导管}}。食管裂孔通过食管和{{迷走神经}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "papilla",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "丝状乳头数量最多，位于舌前 2/3，{{没有}}味蕾。轮廓乳头体积{{最大}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "parotid",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "最大的唾液腺是{{腮腺}}，开口于上颌{{第二磨牙}}相对的颊黏膜。下颌下腺开口于{{舌下阜}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "pharynx",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "咽分鼻咽、口咽、喉咽。{{咽隐窝}}是鼻咽癌好发部位。{{梨状隐窝}}常滞留异物。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "eso-table",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "table",
+    "caption": "食管三个狭窄。距离是距中切牙。",
+    "headers": [
+      "狭窄",
+      "部位",
+      "椎体",
+      "距离"
+    ],
+    "rows": [
+      [
+        "第一狭窄",
+        "食管起始处",
+        "第6颈椎下缘",
+        "15 cm"
+      ],
+      [
+        "第二狭窄",
+        "与左主支气管交叉处",
+        "第4、5胸椎之间",
+        "25 cm"
+      ],
+      [
+        "第三狭窄",
+        "穿膈的食管裂孔",
+        "第10胸椎",
+        "40 cm"
+      ]
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "eso-r0c1",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "狭窄是第一狭窄时，部位是{{食管起始处}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "eso-r0c2",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "狭窄是第一狭窄时，椎体是{{第6颈椎下缘}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "eso-r0c3",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "狭窄是第一狭窄时，距离是{{15 cm}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "eso-r1c1",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "狭窄是第二狭窄时，部位是{{与左主支气管交叉处}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "eso-r1c2",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "狭窄是第二狭窄时，椎体是{{第4、5胸椎之间}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "eso-r1c3",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "狭窄是第二狭窄时，距离是{{25 cm}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "eso-r2c1",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "狭窄是第三狭窄时，部位是{{穿膈的食管裂孔}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "eso-r2c2",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "狭窄是第三狭窄时，椎体是{{第10胸椎}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "eso-r2c3",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "狭窄是第三狭窄时，距离是{{40 cm}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "ugi",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "上消化道包括口腔、咽、食管、{{胃}}和{{十二指肠}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "stomach-part",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "胃分贲门部、胃底、胃体、幽门部。溃疡和癌多在{{幽门窦}}近{{胃小弯}}处。成人容量约{{1500 ml}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "pylorus",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "贲门约在第{{11}}胸椎左侧，幽门约在第{{1}}腰椎右侧。幽门括约肌延缓排空并防止{{肠内容物逆流}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "stomach-wall",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "胃肌层由外向内是{{纵行}}、{{环行}}、{{斜行}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "duodenum",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "十二指肠是小肠中最短的一段。十二指肠大乳头开在{{降部}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "jejunum",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "空肠血管弓{{少}}，只有孤立淋巴滤泡。回肠血管弓{{多}}，还有{{集合}}淋巴滤泡。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "colon-mark",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "结肠和盲肠的三个特征是{{结肠带}}、{{结肠袋}}和{{肠脂垂}}。直肠、肛管和阑尾没有这三样。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "appendix",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "三条结肠带会聚于阑尾根部。麦氏点在右髂前上棘与脐连线的{{中、外 1/3}}交点。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "liver",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "肝是最大的腺体，也是最大的实质性器官。膈面借{{镰状韧带}}分左右叶。右叶{{大而厚}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "porta",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "第一肝门出入的结构包括肝左右管、肝固有动脉左右支、{{肝门静脉}}左右支，以及神经和淋巴管。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "liver-edge",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "成人右肋弓下一般摸不到肝。3 岁以下健康幼儿肝前缘可低于右肋弓{{1.5～2 cm}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "gb",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "胆囊底的体表投影在右锁骨中线与{{右肋弓}}交点附近，发炎时这里有压痛。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "calot",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "胆囊三角由{{胆囊管}}、{{肝总管}}和肝的脏面围成，是寻找{{胆囊动脉}}的标志。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "ampulla",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "胆总管与胰管汇合成{{肝胰壶腹}}，开口于十二指肠大乳头，周围有{{Oddi}}括约肌。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "airway",
+    "block": "解剖",
+    "chapter": "呼吸系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "上呼吸道是鼻、咽、喉。下呼吸道是{{气管}}和各级{{支气管}}，再加上肺。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "sinus-table",
+    "block": "解剖",
+    "chapter": "呼吸系统",
+    "day": 6,
+    "type": "table",
+    "caption": "鼻旁窦开口。蝶窦单独记蝶筛隐窝。",
+    "headers": [
+      "鼻旁窦",
+      "开口"
+    ],
+    "rows": [
+      [
+        "额窦",
+        "中鼻道"
+      ],
+      [
+        "上颌窦",
+        "中鼻道"
+      ],
+      [
+        "筛窦前群、中群",
+        "中鼻道"
+      ],
+      [
+        "筛窦后群",
+        "上鼻道"
+      ],
+      [
+        "蝶窦",
+        "蝶筛隐窝"
+      ]
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "sinus-r0c1",
+    "block": "解剖",
+    "chapter": "呼吸系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "鼻旁窦是额窦时，开口是{{中鼻道}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "sinus-r1c1",
+    "block": "解剖",
+    "chapter": "呼吸系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "鼻旁窦是上颌窦时，开口是{{中鼻道}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "sinus-r2c1",
+    "block": "解剖",
+    "chapter": "呼吸系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "鼻旁窦是筛窦前群、中群时，开口是{{中鼻道}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "sinus-r3c1",
+    "block": "解剖",
+    "chapter": "呼吸系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "鼻旁窦是筛窦后群时，开口是{{上鼻道}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "sinus-r4c1",
+    "block": "解剖",
+    "chapter": "呼吸系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "鼻旁窦是蝶窦时，开口是{{蝶筛隐窝}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "max-sinus",
+    "block": "解剖",
+    "chapter": "呼吸系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "上颌窦开口{{高于}}窦底，分泌物不容易排出。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "glottis",
+    "block": "解剖",
+    "chapter": "呼吸系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "喉腔最窄的地方是{{声门裂}}。声门下腔黏膜下疏松，小儿感染易发生{{喉水肿}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "bronchus",
+    "block": "解剖",
+    "chapter": "呼吸系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "右主支气管{{短而粗}}，嵴下角小，异物容易坠入。左主支气管{{细而长}}，嵴下角大。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "lung-lobe",
+    "block": "解剖",
+    "chapter": "呼吸系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "左肺{{两}}叶，只有斜裂；右肺{{三}}叶，有斜裂和水平裂。左肺前缘下部有{{心切迹}}。",
+    "note": "所以没有左肺中叶肺炎。",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "pleura",
+    "block": "解剖",
+    "chapter": "呼吸系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "胸膜腔左右各一，互不相通，腔内是{{负压}}，只有少量浆液。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "recess",
+    "block": "解剖",
+    "chapter": "呼吸系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "肋膈隐窝是位置{{最低}}、容量{{最大}}的胸膜隐窝，积液常先积在这里。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "parietal",
+    "block": "解剖",
+    "chapter": "呼吸系统",
+    "day": 6,
+    "type": "list",
+    "prompt": "壁胸膜的四部分",
+    "items": [
+      "肋胸膜",
+      "膈胸膜",
+      "纵隔胸膜",
+      "胸膜顶"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "kidney-pos",
+    "block": "解剖",
+    "chapter": "泌尿生殖",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "右肾比左肾低约{{1～2 cm}}，因为受肝挤压。肾是腹膜{{外}}位器官。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "hilum",
+    "block": "解剖",
+    "chapter": "泌尿生殖",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "肾蒂由前向后是{{肾静脉}}、{{肾动脉}}、{{肾盂}}。由上向下是肾动脉、肾静脉、肾盂。",
+    "note": "前静后动，上动下静。",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "renal-angle",
+    "block": "解剖",
+    "chapter": "泌尿生殖",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "肾区在竖脊肌外侧缘与第{{12}}肋的夹角。肾门约平第{{1}}腰椎。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "ureter-table",
+    "block": "解剖",
+    "chapter": "泌尿生殖",
+    "day": 7,
+    "type": "table",
+    "caption": "输尿管三个狭窄，结石易嵌顿。",
+    "headers": [
+      "狭窄",
+      "部位"
+    ],
+    "rows": [
+      [
+        "第一狭窄",
+        "肾盂与输尿管移行处"
+      ],
+      [
+        "第二狭窄",
+        "跨髂血管、小骨盆入口处"
+      ],
+      [
+        "第三狭窄",
+        "穿膀胱壁的壁内部"
+      ]
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "ureter-r0c1",
+    "block": "解剖",
+    "chapter": "泌尿生殖",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "狭窄是第一狭窄时，部位是{{肾盂与输尿管移行处}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "ureter-r1c1",
+    "block": "解剖",
+    "chapter": "泌尿生殖",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "狭窄是第二狭窄时，部位是{{跨髂血管、小骨盆入口处}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "ureter-r2c1",
+    "block": "解剖",
+    "chapter": "泌尿生殖",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "狭窄是第三狭窄时，部位是{{穿膀胱壁的壁内部}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "bladder",
+    "block": "解剖",
+    "chapter": "泌尿生殖",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "成人膀胱容量平均{{350～500 ml}}，最大约{{800 ml}}。膀胱最下部是{{膀胱颈}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "trigone",
+    "block": "解剖",
+    "chapter": "泌尿生殖",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "膀胱三角在左右输尿管口和{{尿道内口}}之间，始终平滑，是肿瘤、结核和炎症的好发部位。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "vas",
+    "block": "解剖",
+    "chapter": "泌尿生殖",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "输精管结扎的理想部位是位置表浅的{{精索部}}。睾丸既产精子，也分泌{{雄激素}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "urethra-n",
+    "block": "解剖",
+    "chapter": "泌尿生殖",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "男性尿道最窄的是{{尿道外口}}。膜部在骨盆骨折时容易损伤。耻骨下弯{{恒定}}，耻骨前弯可消失。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "urethra-wide",
+    "block": "解剖",
+    "chapter": "泌尿生殖",
+    "day": 7,
+    "type": "list",
+    "prompt": "男性尿道的三个膨大",
+    "items": [
+      "前列腺部",
+      "尿道球部",
+      "舟状窝"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "tube",
+    "block": "解剖",
+    "chapter": "泌尿生殖",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "输卵管结扎多在{{峡部}}。受精和宫外孕好发在{{壶腹部}}。识别输卵管的标志是{{输卵管伞}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "uterus",
+    "block": "解剖",
+    "chapter": "泌尿生殖",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "成人未孕子宫呈倒置梨形。膀胱空虚时呈轻度{{前倾前屈}}。妊娠时伸长形成子宫下段的是{{子宫峡}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "uterus-lig",
+    "block": "解剖",
+    "chapter": "泌尿生殖",
+    "day": 7,
+    "type": "list",
+    "prompt": "子宫的固定装置",
+    "items": [
+      "子宫阔韧带",
+      "子宫圆韧带",
+      "子宫主韧带",
+      "骶子宫韧带"
+    ],
+    "note": "圆韧带帮助前倾。",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "intra",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "list",
+    "prompt": "腹膜内位器官里这些要记住",
+    "items": [
+      "胃",
+      "空肠",
+      "回肠",
+      "盲肠",
+      "阑尾",
+      "横结肠",
+      "乙状结肠",
+      "脾",
+      "卵巢",
+      "输卵管"
+    ],
+    "note": "十二指肠只有上部是内位。",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "inter",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "list",
+    "prompt": "腹膜间位器官",
+    "items": [
+      "肝",
+      "胆囊",
+      "升结肠",
+      "降结肠",
+      "直肠上段",
+      "子宫",
+      "膀胱"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "retro",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "list",
+    "prompt": "腹膜外位器官",
+    "items": [
+      "肾",
+      "肾上腺",
+      "胰",
+      "输尿管",
+      "十二指肠降部和水平部",
+      "直肠中下部"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "absorb",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "腹膜的功能包括分泌、吸收、保护、支持和修复。吸收能力强的是{{上腹部}}腹膜。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "circ",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "体循环从{{左心室}}射出，经体静脉回到{{右心房}}。肺循环从{{右心室}}到肺，再经肺静脉回到{{左心房}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "apex",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "心尖由{{左心室}}构成，搏动在左侧第{{5}}肋间隙、锁骨中线内侧 1～2 cm。心约{{2/3}}在正中线左侧。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "heart-surf",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "胸肋面大部分是{{右心房和右心室}}。膈面大部分是{{左心室}}。右缘是{{右心房}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "grooves",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "冠状沟是心房和心室的分界。前后室间沟是{{左右心室}}的分界。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "ra",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "右心房有三个入口：上腔静脉口、下腔静脉口、{{冠状窦口}}，一个出口是{{右房室口}}。卵圆窝在房间隔。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "la",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "左心房有{{四个}}肺静脉口，出口是左房室口。四个腔里最靠后的是{{左心房}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "valves",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "右房室口是{{三尖瓣}}，左房室口是{{二尖瓣}}。肺动脉口和主动脉口是{{半月瓣}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "septum",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "房间隔最薄处是{{卵圆窝}}。室间隔缺损多发生在{{膜部}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "conduct",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "list",
+    "prompt": "心传导系统的顺序",
+    "items": [
+      "窦房结",
+      "结间束",
+      "房室结",
+      "房室束",
+      "左右束支",
+      "浦肯野纤维"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "sa",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "正常起搏点是{{窦房结}}，位于上腔静脉与右心耳交界处的心外膜下。房室交界是最重要的{{次级}}起搏点。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "lad",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "左冠状动脉分为{{前室间支}}和{{旋支}}。前室间支供应室间隔前{{2/3}}和左室前壁。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "aorta-arch",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "主动脉弓的分支自右向左是{{头臂干}}、{{左颈总动脉}}、{{左锁骨下动脉}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "carotid",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "颈总动脉在{{甲状软骨上缘}}分为颈内、颈外动脉。头面部大出血时可把它压向第{{6}}颈椎横突。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "sinus-body",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "颈动脉窦是{{压力}}感受器，血压高时使心跳减慢、血管扩张。颈动脉小球是{{化学}}感受器。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "pulse",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "摸脉搏常用{{桡动脉}}下段。前臂和手出血可在臂中部压迫{{肱动脉}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "celiac",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "腹主动脉不成对的脏支是{{腹腔干}}、{{肠系膜上动脉}}和{{肠系膜下动脉}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "danger",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "面静脉没有静脉瓣。鼻根到两侧口角是{{危险三角}}，挤压感染可波及颅内。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "azygos",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "奇静脉沟通上腔静脉和下腔静脉。静脉角是{{淋巴导管}}注入的地方。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "gsv",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "全身最长的静脉是{{大隐静脉}}，位置表浅，常用来输液。深静脉血反流进浅静脉可造成{{静脉曲张}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "portal",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "肝门静脉由{{脾静脉}}和{{肠系膜上静脉}}汇合而成，是肝的{{功能}}血管，最后经肝静脉注入下腔静脉。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "portal-anas",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "list",
+    "prompt": "肝门静脉与腔静脉的四处交通",
+    "items": [
+      "食管静脉丛",
+      "直肠静脉丛",
+      "脐周的腹壁静脉",
+      "椎内外静脉丛"
+    ],
+    "note": "门脉高压时出现食管胃底静脉曲张、痔和腹壁静脉曲张。",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "thoracic-duct",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "胸导管起自{{乳糜池}}，注入{{左静脉角}}，引流全身约{{3/4}}的淋巴。右淋巴导管注入右静脉角，引流其余{{1/4}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "spleen",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "脾是最大的淋巴器官，位于左季肋部第{{9～11}}肋深面，长轴与第{{10}}肋一致。脾肿大时的触诊标志是{{脾切迹}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "eye-coat",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "眼球纤维膜前 1/6 是{{角膜}}，后 5/6 是{{巩膜}}。角膜没有血管，但感觉神经丰富。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "pupil",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "瞳孔括约肌由{{副交感}}神经支配，使瞳孔缩小。瞳孔开大肌由{{交感}}神经支配。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "ciliary",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "睫状体的作用是调节{{晶状体}}曲度，并产生{{房水}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "fovea",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "视神经盘没有感光细胞，叫{{生理性盲点}}。感光最敏锐的是黄斑{{中央凹}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "aqueous",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "list",
+    "prompt": "房水的循环顺序",
+    "items": [
+      "睫状体产生",
+      "眼后房",
+      "瞳孔",
+      "眼前房",
+      "虹膜角膜角",
+      "巩膜静脉窦",
+      "眼静脉"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "lens",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "晶状体无血管、无神经。混浊称为{{白内障}}。它是眼屈光系统的主要装置。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "light-path",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "list",
+    "prompt": "光线从角膜到视网膜会经过",
+    "items": [
+      "角膜",
+      "房水",
+      "瞳孔",
+      "晶状体",
+      "玻璃体",
+      "视网膜"
+    ],
+    "note": "不经过巩膜。虹膜只是瞳孔的边界，不是必经的屈光间质。",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "eyem-table",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "table",
+    "caption": "眼外肌。除了上斜和外直，其余都是动眼神经。",
+    "headers": [
+      "肌肉",
+      "作用",
+      "神经"
+    ],
+    "rows": [
+      [
+        "上斜肌",
+        "下外",
+        "滑车神经"
+      ],
+      [
+        "外直肌",
+        "外展",
+        "展神经"
+      ],
+      [
+        "上直肌",
+        "上内",
+        "动眼神经"
+      ],
+      [
+        "下直肌",
+        "下内",
+        "动眼神经"
+      ],
+      [
+        "内直肌",
+        "内收",
+        "动眼神经"
+      ],
+      [
+        "下斜肌",
+        "上外",
+        "动眼神经"
+      ]
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "eyem-r0c1",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "肌肉是上斜肌时，作用是{{下外}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "eyem-r0c2",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "肌肉是上斜肌时，神经是{{滑车神经}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "eyem-r1c1",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "肌肉是外直肌时，作用是{{外展}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "eyem-r1c2",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "肌肉是外直肌时，神经是{{展神经}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "eyem-r2c1",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "肌肉是上直肌时，作用是{{上内}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "eyem-r2c2",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "肌肉是上直肌时，神经是{{动眼神经}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "eyem-r3c1",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "肌肉是下直肌时，作用是{{下内}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "eyem-r3c2",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "肌肉是下直肌时，神经是{{动眼神经}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "eyem-r4c1",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "肌肉是内直肌时，作用是{{内收}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "eyem-r4c2",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "肌肉是内直肌时，神经是{{动眼神经}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "eyem-r5c1",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "肌肉是下斜肌时，作用是{{上外}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "eyem-r5c2",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "肌肉是下斜肌时，神经是{{动眼神经}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "ear-canal",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "外耳道长约 2.0～2.5 cm，外 1/3 是{{软骨}}部，内 2/3 是{{骨}}部。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "ossicles",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "list",
+    "prompt": "三块听小骨，由外向内",
+    "items": [
+      "锤骨",
+      "砧骨",
+      "镫骨"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "eustachian",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "咽鼓管使鼓室气压与外界平衡。幼儿的咽鼓管较成人{{短、平、粗}}，咽部感染容易进入鼓室。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "balance",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "椭圆囊和球囊感受头部静止位置和{{直线}}变速。壶腹嵴感受头部{{旋转}}变速。螺旋器是{{听觉}}感受器。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "air-cond",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "正常听觉以{{空气}}传导为主：鼓膜、听小骨、前庭窗、淋巴，再到螺旋器。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cord-end",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "成人脊髓下端约平第{{1}}腰椎下缘。新生儿可达第{{3}}腰椎下缘。腰穿常在第{{3、4}}腰椎棘突之间。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cord-seg",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "上颈髓与同序数椎骨对应。腰髓节段大约对第{{10～12}}胸椎，骶髓和尾髓对第{{1}}腰椎。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "medulla",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "延髓有生命中枢之称。锥体下端大部分皮质脊髓束纤维形成{{锥体交叉}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "tonsil",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "颅压高时，{{小脑扁桃体}}可被挤入枕骨大孔，形成枕骨大孔疝。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cereb-table",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "table",
+    "caption": "小脑三个功能分区。",
+    "headers": [
+      "分区",
+      "作用",
+      "损伤"
+    ],
+    "rows": [
+      [
+        "前庭小脑",
+        "维持平衡",
+        "平衡失调、眼球震颤"
+      ],
+      [
+        "脊髓小脑",
+        "调节肌张力",
+        "肌张力低下"
+      ],
+      [
+        "大脑小脑",
+        "精细随意运动",
+        "意向性震颤"
+      ]
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cereb-r0c1",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "分区是前庭小脑时，作用是{{维持平衡}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cereb-r0c2",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "分区是前庭小脑时，损伤是{{平衡失调、眼球震颤}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cereb-r1c1",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "分区是脊髓小脑时，作用是{{调节肌张力}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cereb-r1c2",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "分区是脊髓小脑时，损伤是{{肌张力低下}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cereb-r2c1",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "分区是大脑小脑时，作用是{{精细随意运动}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cereb-r2c2",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "分区是大脑小脑时，损伤是{{意向性震颤}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "lang-table",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "table",
+    "caption": "四个语言中枢。",
+    "headers": [
+      "中枢",
+      "部位",
+      "损伤"
+    ],
+    "rows": [
+      [
+        "运动性语言中枢",
+        "额下回后部",
+        "运动性失语"
+      ],
+      [
+        "听觉性语言中枢",
+        "颞上回后部",
+        "感觉性失语"
+      ],
+      [
+        "书写中枢",
+        "额中回后部",
+        "失写"
+      ],
+      [
+        "视觉性语言中枢",
+        "角回",
+        "失读"
+      ]
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "lang-r0c1",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "中枢是运动性语言中枢时，部位是{{额下回后部}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "lang-r0c2",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "中枢是运动性语言中枢时，损伤是{{运动性失语}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "lang-r1c1",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "中枢是听觉性语言中枢时，部位是{{颞上回后部}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "lang-r1c2",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "中枢是听觉性语言中枢时，损伤是{{感觉性失语}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "lang-r2c1",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "中枢是书写中枢时，部位是{{额中回后部}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "lang-r2c2",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "中枢是书写中枢时，损伤是{{失写}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "lang-r3c1",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "中枢是视觉性语言中枢时，部位是{{角回}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "lang-r3c2",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "中枢是视觉性语言中枢时，损伤是{{失读}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cortex",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "躯体运动中枢在{{中央前回}}和旁小叶前部。躯体感觉中枢在{{中央后回}}。视觉中枢在枕叶{{距状沟}}上下。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "capsule",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "内囊位于丘脑、尾状核和豆状核之间。大范围损伤出现对侧{{偏瘫}}、{{偏身感觉障碍}}和{{偏盲}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "plex-table",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "table",
+    "caption": "臂丛损伤的畸形。",
+    "headers": [
+      "神经",
+      "相关肌",
+      "表现"
+    ],
+    "rows": [
+      [
+        "胸长神经",
+        "前锯肌",
+        "翼状肩"
+      ],
+      [
+        "肌皮神经",
+        "肱二头肌",
+        "屈肘无力"
+      ],
+      [
+        "正中神经",
+        "前臂屈肌等",
+        "猿掌"
+      ],
+      [
+        "尺神经",
+        "手内在肌等",
+        "爪形手"
+      ],
+      [
+        "桡神经",
+        "伸肌",
+        "垂腕"
+      ],
+      [
+        "腋神经",
+        "三角肌",
+        "方肩"
+      ]
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "plex-r0c1",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "神经是胸长神经时，相关肌是{{前锯肌}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "plex-r0c2",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "神经是胸长神经时，表现是{{翼状肩}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "plex-r1c1",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "神经是肌皮神经时，相关肌是{{肱二头肌}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "plex-r1c2",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "神经是肌皮神经时，表现是{{屈肘无力}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "plex-r2c1",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "神经是正中神经时，相关肌是{{前臂屈肌等}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "plex-r2c2",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "神经是正中神经时，表现是{{猿掌}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "plex-r3c1",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "神经是尺神经时，相关肌是{{手内在肌等}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "plex-r3c2",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "神经是尺神经时，表现是{{爪形手}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "plex-r4c1",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "神经是桡神经时，相关肌是{{伸肌}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "plex-r4c2",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "神经是桡神经时，表现是{{垂腕}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "plex-r5c1",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "神经是腋神经时，相关肌是{{三角肌}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "plex-r5c2",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "神经是腋神经时，表现是{{方肩}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "sciatic",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "全身最粗最长的神经是{{坐骨神经}}。腓总神经损伤呈{{马蹄内翻足}}，走路是跨阈步态。胫神经损伤呈{{钩状足}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cn-name",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "list",
+    "prompt": "十二对脑神经按顺序",
+    "items": [
+      "嗅神经",
+      "视神经",
+      "动眼神经",
+      "滑车神经",
+      "三叉神经",
+      "展神经",
+      "面神经",
+      "前庭蜗神经",
+      "舌咽神经",
+      "迷走神经",
+      "副神经",
+      "舌下神经"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cn-type",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "纯感觉的是第{{1、2、8}}对。副交感纤维只存在于第{{3、7、9、10}}对。最细的是{{滑车神经}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cn-exit",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "嗅神经连端脑，视神经连间脑。动眼和滑车连{{中脑}}。三叉、展、面、前庭蜗连{{脑桥}}。后四对连{{延髓}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cn5",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "三叉神经支配面部感觉和{{咀嚼肌}}，还管舌前 2/3 的{{一般感觉}}。损伤后角膜反射消失。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cn7",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "面神经管外面瘫时，额纹消失、闭眼困难、口角歪斜，还影响舌前 2/3 的{{味觉}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cn10",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "行程最长、分布最广的脑神经是{{迷走神经}}。喉返神经损伤引起{{声音嘶哑}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cn12",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "一侧舌下神经损伤，伸舌时舌尖偏向{{患侧}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cn11",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "副神经支配{{胸锁乳突肌}}和{{斜方肌}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "vision-table",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "table",
+    "caption": "视觉通路损伤。右眼全盲是右眼视神经，不是视辐射。",
+    "headers": [
+      "损伤部位",
+      "视野"
+    ],
+    "rows": [
+      [
+        "一侧视神经",
+        "该眼全盲"
+      ],
+      [
+        "视交叉中央",
+        "双眼颞侧偏盲"
+      ],
+      [
+        "视交叉外侧",
+        "患侧鼻侧偏盲"
+      ],
+      [
+        "一侧视束或视辐射",
+        "双眼对侧同向性偏盲"
+      ]
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "vision-r0c1",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "损伤部位是一侧视神经时，视野是{{该眼全盲}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "vision-r1c1",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "损伤部位是视交叉中央时，视野是{{双眼颞侧偏盲}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "vision-r2c1",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "损伤部位是视交叉外侧时，视野是{{患侧鼻侧偏盲}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "vision-r3c1",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "损伤部位是一侧视束或视辐射时，视野是{{双眼对侧同向性偏盲}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "visual-path",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "list",
+    "prompt": "视觉传导的主要站",
+    "items": [
+      "感光细胞",
+      "双极细胞",
+      "节细胞",
+      "视神经",
+      "视交叉",
+      "视束",
+      "外侧膝状体",
+      "视辐射",
+      "距状沟皮质"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "meninges",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "脊髓被膜由外向内是{{硬脊膜}}、{{蛛网膜}}、{{软脊膜}}。硬膜外麻醉把药注入{{硬膜外隙}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "csf-space",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "脑脊液在{{蛛网膜下隙}}。颅底骨折容易同时撕破硬脑膜和脑蛛网膜，造成脑脊液{{外漏}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "arch-protrude",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "list",
+    "prompt": "椎弓上的突起",
+    "items": [
+      "棘突",
+      "横突",
+      "上关节突",
+      "下关节突"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "arch-parts",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "椎弓分成{{椎弓根}}和{{椎弓板}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "tv-shape",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "胸椎椎体呈{{心形}}，有横突肋凹，棘突{{叠瓦状}}。腰椎椎体呈{{肾形}}，关节面几乎呈{{矢状位}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "sternum-parts",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "胸骨分{{柄}}、{{体}}和{{剑突}}。胸骨角是柄与体连接处向前的突起。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "neurocranium",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "list",
+    "prompt": "八块脑颅骨",
+    "items": [
+      "额骨",
+      "筛骨",
+      "蝶骨",
+      "枕骨",
+      "顶骨（成对）",
+      "颞骨（成对）"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "viscerocranium-pair",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "list",
+    "prompt": "成对的面颅骨",
+    "items": [
+      "上颌骨",
+      "颧骨",
+      "鼻骨",
+      "泪骨",
+      "腭骨",
+      "下鼻甲"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "bone-mcq",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "骨髓腔内的红骨髓大约在{{5岁}}后变成黄骨髓并失去造血功能。骨膜在成年损伤后{{可以}}恢复成骨功能。",
+    "note": "例题里「骨损伤时无法恢复功能」是错的。",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "axial",
+    "block": "解剖",
+    "chapter": "绪论与骨学",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "中轴骨包括{{躯干骨}}和{{颅}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "ligamentum-flavum",
+    "block": "解剖",
+    "chapter": "关节与肌",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "黄韧带连结相邻{{椎弓板}}，位于椎管内，限制脊柱过度前屈。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "supraspinous",
+    "block": "解剖",
+    "chapter": "关节与肌",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "棘上韧带连接{{胸、腰、骶}}椎各棘突尖。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "biceps-tendon",
+    "block": "解剖",
+    "chapter": "关节与肌",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "肱二头肌长头腱在结节间滑液鞘内穿过{{肩关节}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "sartorius",
+    "block": "解剖",
+    "chapter": "关节与肌",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "缝匠肌屈髋、屈膝，并使已屈的膝关节{{旋内}}，由{{股神经}}支配。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "erector",
+    "block": "解剖",
+    "chapter": "关节与肌",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "竖脊肌一侧收缩使脊柱向{{同侧}}屈，两侧收缩使脊柱{{后伸}}并仰头。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "serratus",
+    "block": "解剖",
+    "chapter": "关节与肌",
+    "day": 5,
+    "type": "cloze",
+    "prompt": "前锯肌把肩胛骨拉向胸壁，并提肋帮助{{深吸气}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "diaphragm-holes",
+    "block": "解剖",
+    "chapter": "关节与肌",
+    "day": 5,
+    "type": "list",
+    "prompt": "膈的三个孔及通过结构",
+    "items": [
+      "腔静脉孔，约第8胸椎：下腔静脉",
+      "食管裂孔，约第10胸椎：食管和迷走神经",
+      "主动脉裂孔，约第12胸椎：主动脉和胸导管"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "tongue-papilla",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "list",
+    "prompt": "四种舌乳头",
+    "items": [
+      "丝状乳头",
+      "菌状乳头",
+      "叶状乳头",
+      "轮廓乳头"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "sublingual",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "舌下腺大管开口于{{舌下阜}}，小管开口于{{舌下襞}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "laryngopharynx",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "喉咽上起{{会厌上缘}}，下至第{{6}}颈椎体下缘续于食管。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "stomach-4",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "list",
+    "prompt": "胃的四部",
+    "items": [
+      "贲门部",
+      "胃底",
+      "胃体",
+      "幽门部"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "stomach-neighbor",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "胃后壁与胰、横结肠、左肾上部和{{左肾上腺}}相邻。胃底与膈和{{脾}}相邻。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "pyloric-parts",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "幽门部借中间沟分成{{幽门管}}和{{幽门窦}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "large-intestine",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "list",
+    "prompt": "大肠的五部分",
+    "items": [
+      "盲肠",
+      "阑尾",
+      "结肠",
+      "直肠",
+      "肛管"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "ileocecal",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "回肠末端的{{回盲瓣}}防止盲肠内容物逆流回小肠。盲肠位于{{右髂窝}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "biliary",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "list",
+    "prompt": "肝外胆道",
+    "items": [
+      "胆囊",
+      "肝左管",
+      "肝右管",
+      "肝总管",
+      "胆总管"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "gb-parts",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "list",
+    "prompt": "胆囊的四部分",
+    "items": [
+      "底",
+      "体",
+      "颈",
+      "管"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "liver-border",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "肝上界可连这三点：右锁骨中线与第{{5}}肋交点，前正中线与{{剑胸结合}}，左锁骨中线与第{{5}}肋间隙。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "liver-site",
+    "block": "解剖",
+    "chapter": "消化系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "肝大部分在右季肋区和{{腹上区}}，小部分在{{左季肋区}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "sinus-fn",
+    "block": "解剖",
+    "chapter": "呼吸系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "鼻旁窦能温暖、湿润空气，并对发音起{{共鸣}}作用，又称副鼻窦。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "lung-shape",
+    "block": "解剖",
+    "chapter": "呼吸系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "右肺{{宽而短}}，左肺{{狭而长}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "recesses",
+    "block": "解剖",
+    "chapter": "呼吸系统",
+    "day": 6,
+    "type": "list",
+    "prompt": "胸膜隐窝包括",
+    "items": [
+      "肋膈隐窝",
+      "肋纵隔隐窝",
+      "膈纵隔隐窝"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "ridge-angle",
+    "block": "解剖",
+    "chapter": "呼吸系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "气管中线与主支气管下缘的夹角叫{{嵴下角}}。右主支气管的这个角更{{小}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "larynx-vestibule",
+    "block": "解剖",
+    "chapter": "呼吸系统",
+    "day": 6,
+    "type": "cloze",
+    "prompt": "喉中间腔是{{声襞}}与{{前庭襞}}之间的部分。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "ureter-parts",
+    "block": "解剖",
+    "chapter": "泌尿生殖",
+    "day": 7,
+    "type": "list",
+    "prompt": "输尿管的三段",
+    "items": [
+      "腹部",
+      "盆部",
+      "壁内部"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "urethra-3",
+    "block": "解剖",
+    "chapter": "泌尿生殖",
+    "day": 7,
+    "type": "list",
+    "prompt": "男性尿道三段，由后向前",
+    "items": [
+      "前列腺部",
+      "膜部",
+      "海绵体部"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "urethra-ant",
+    "block": "解剖",
+    "chapter": "泌尿生殖",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "前尿道是{{海绵体部}}。后尿道是{{膜部}}和{{前列腺部}}。前列腺部最{{宽}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "urethra-narrow",
+    "block": "解剖",
+    "chapter": "泌尿生殖",
+    "day": 7,
+    "type": "list",
+    "prompt": "男性尿道三个狭窄",
+    "items": [
+      "尿道内口",
+      "膜部",
+      "尿道外口"
+    ],
+    "note": "外口最窄。",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "male-gland",
+    "block": "解剖",
+    "chapter": "泌尿生殖",
+    "day": 7,
+    "type": "list",
+    "prompt": "男性附属腺",
+    "items": [
+      "精囊",
+      "前列腺",
+      "尿道球腺"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "male-duct",
+    "block": "解剖",
+    "chapter": "泌尿生殖",
+    "day": 7,
+    "type": "list",
+    "prompt": "男性生殖管道",
+    "items": [
+      "附睾",
+      "输精管",
+      "射精管",
+      "男性尿道"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "female-duct",
+    "block": "解剖",
+    "chapter": "泌尿生殖",
+    "day": 7,
+    "type": "list",
+    "prompt": "女性生殖管道",
+    "items": [
+      "输卵管",
+      "子宫",
+      "阴道"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "tube-parts",
+    "block": "解剖",
+    "chapter": "泌尿生殖",
+    "day": 7,
+    "type": "list",
+    "prompt": "输卵管四部，由子宫向外",
+    "items": [
+      "子宫部",
+      "峡部",
+      "壶腹部",
+      "漏斗部"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "uterus-parts",
+    "block": "解剖",
+    "chapter": "泌尿生殖",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "子宫分{{底}}、{{体}}、{{颈}}。颈管下口通阴道，称为{{子宫口}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "uterus-place",
+    "block": "解剖",
+    "chapter": "泌尿生殖",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "子宫在小骨盆中央，位于{{膀胱}}与{{直肠}}之间。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "vas-parts",
+    "block": "解剖",
+    "chapter": "泌尿生殖",
+    "day": 7,
+    "type": "list",
+    "prompt": "输精管的四部",
+    "items": [
+      "睾丸部",
+      "精索部",
+      "腹股沟部",
+      "盆部"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "kidney-shape",
+    "block": "解剖",
+    "chapter": "泌尿生殖",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "肾形似{{蚕豆}}，左右各一，位于腹后壁。内侧缘中部的凹陷是{{肾门}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "heart-external",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "list",
+    "prompt": "心的外形：一尖、一底、两面、三缘、四沟",
+    "items": [
+      "心尖：左心室",
+      "心底：主要是左心房",
+      "胸肋面：大部分右心房和右心室",
+      "膈面：大部分左心室",
+      "右缘：右心房",
+      "冠状沟分隔心房和心室"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "rv-in",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "右心室流入道的入口是右房室口，防止逆流的结构是{{三尖瓣}}复合体，包括瓣环、瓣膜、{{腱索}}和乳头肌。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "rv-out",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "右心室流出道又称动脉圆锥。肺动脉口的{{肺动脉瓣}}在心室{{舒张}}时关闭。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "lv-split",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "左心室以{{二尖瓣前尖}}为界，分成流入道和流出道。左心室收缩时二尖瓣{{闭合}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "lca-origin",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "左冠状动脉起于主动脉{{左窦}}，走在左心耳与肺动脉干之间。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "coronary-sinus",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "心的大部分静脉血经{{冠状窦}}汇入右心房。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "aorta-parts",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "list",
+    "prompt": "主动脉的三段",
+    "items": [
+      "升主动脉",
+      "主动脉弓",
+      "降主动脉"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "coronary-from",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "左右冠状动脉发自{{升主动脉}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "face-art",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "面部出血可在咬肌前缘、下颌骨下缘压迫{{面动脉}}。头皮前部出血可压迫{{颞浅动脉}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "mma",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "上颌动脉的分支{{脑膜中动脉}}前支经过翼点内面。颞部骨折易伤及它，形成硬膜外血肿。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "vertebral",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "锁骨下动脉的{{椎动脉}}分支分布于脑和脊髓。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "paired-aa",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "list",
+    "prompt": "腹主动脉的成对脏支",
+    "items": [
+      "肾上腺中动脉",
+      "肾动脉",
+      "睾丸动脉或卵巢动脉"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "celiac-br",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "list",
+    "prompt": "腹腔干的三支",
+    "items": [
+      "胃左动脉",
+      "肝总动脉",
+      "脾动脉"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "svc-drain",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "上腔静脉系收集头颈、上肢和胸部的静脉血，但不包括{{心}}和{{肺}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "venous-angle",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "锁骨下静脉与{{颈内静脉}}汇成头臂静脉，汇合处称{{静脉角}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "portal-trib",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "list",
+    "prompt": "肝门静脉的属支",
+    "items": [
+      "肠系膜上静脉",
+      "脾静脉",
+      "肠系膜下静脉",
+      "胃左静脉",
+      "胃右静脉",
+      "胆囊静脉",
+      "附脐静脉"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "spleen-fn",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "list",
+    "prompt": "脾的功能",
+    "items": [
+      "储血",
+      "造血",
+      "清除衰老红细胞",
+      "免疫应答"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "accessory-spleen",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "脾功能亢进做脾切除时，应同时切除{{副脾}}。正常脾在左肋弓下{{摸不到}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "ivc",
+    "block": "解剖",
+    "chapter": "腹膜与心血管",
+    "day": 7,
+    "type": "cloze",
+    "prompt": "下腔静脉由左右{{髂总静脉}}汇合，沿腹主动脉右侧上行，穿膈的{{腔静脉孔}}注入右心房。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "eye-layers",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "list",
+    "prompt": "眼球壁三层，由外向内",
+    "items": [
+      "纤维膜：角膜、巩膜",
+      "血管膜：虹膜、睫状体、脉络膜",
+      "视网膜"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "sclera",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "巩膜占眼球纤维膜后{{5/6}}。{{巩膜静脉窦}}是房水流出的通道。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "choroid",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "脉络膜占血管膜后{{2/3}}，富含血管和色素。视网膜视部的功能是{{感光}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "chambers",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "眼房在角膜和晶状体之间，以虹膜分为{{前房}}和{{后房}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "extraocular",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "list",
+    "prompt": "运动眼球的肌肉数目",
+    "items": [
+      "四块直肌",
+      "两块斜肌",
+      "另有上睑提肌运动眼睑"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "middle-ear",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "list",
+    "prompt": "中耳的构成",
+    "items": [
+      "鼓室",
+      "咽鼓管",
+      "乳突窦",
+      "乳突小房"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "bony-labyrinth",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "list",
+    "prompt": "骨迷路三部分",
+    "items": [
+      "耳蜗",
+      "前庭",
+      "骨半规管"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "membranous",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "list",
+    "prompt": "膜迷路三部分",
+    "items": [
+      "椭圆囊和球囊",
+      "膜半规管",
+      "蜗管"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "hearing-path",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "list",
+    "prompt": "空气传导的顺序",
+    "items": [
+      "耳廓",
+      "外耳道",
+      "鼓膜",
+      "听小骨",
+      "前庭窗",
+      "内耳淋巴",
+      "螺旋器",
+      "蜗神经",
+      "听觉中枢"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "outer-ear",
+    "block": "解剖",
+    "chapter": "感官",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "外耳包括{{耳廓}}、{{外耳道}}和{{鼓膜}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cord-map-table",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "table",
+    "caption": "脊髓节段比椎骨高。盖住对应椎骨。",
+    "headers": [
+      "节段",
+      "大约对到"
+    ],
+    "rows": [
+      [
+        "C1～C4",
+        "同序数椎骨"
+      ],
+      [
+        "C5～C8",
+        "同序数椎骨的上一块"
+      ],
+      [
+        "T1～T4",
+        "同序数椎骨的上一块"
+      ],
+      [
+        "T5～T8",
+        "同序数椎骨的上两块"
+      ],
+      [
+        "T9～T12",
+        "同序数椎骨的上三块"
+      ],
+      [
+        "腰髓",
+        "第10～12胸椎"
+      ],
+      [
+        "骶髓和尾髓",
+        "第1腰椎"
+      ]
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cord-map-r0c1",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "节段是C1～C4时，大约对到是{{同序数椎骨}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cord-map-r1c1",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "节段是C5～C8时，大约对到是{{同序数椎骨的上一块}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cord-map-r2c1",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "节段是T1～T4时，大约对到是{{同序数椎骨的上一块}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cord-map-r3c1",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "节段是T5～T8时，大约对到是{{同序数椎骨的上两块}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cord-map-r4c1",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "节段是T9～T12时，大约对到是{{同序数椎骨的上三块}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cord-map-r5c1",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "节段是腰髓时，大约对到是{{第10～12胸椎}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cord-map-r6c1",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "节段是骶髓和尾髓时，大约对到是{{第1腰椎}}",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cord-nerves",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "脊神经有{{31}}对。脊髓上端在{{枕骨大孔}}与延髓相连。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "brainstem",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "list",
+    "prompt": "脑干自下而上",
+    "items": [
+      "延髓",
+      "脑桥",
+      "中脑"
+    ],
+    "note": "延髓、脑桥和小脑之间是第四脑室。",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "fourth",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "第四脑室由延髓、脑桥和{{小脑}}围成。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cerebellum-nuclei",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "list",
+    "prompt": "小脑分区和对应的核",
+    "items": [
+      "前庭小脑：顶核",
+      "脊髓小脑：球状核和栓状核",
+      "大脑小脑：齿状核"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "capsule-two",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "内囊小范围损伤出现对侧偏瘫和对侧偏身感觉障碍，即{{两偏}}。再伤及视辐射才出现对侧同向性偏盲，成为{{三偏}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "basal",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "list",
+    "prompt": "基底核包括",
+    "items": [
+      "纹状体",
+      "屏状核",
+      "杏仁体"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cn3-muscles",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "动眼神经支配下直肌、内直肌、下斜肌和{{上直肌}}，副交感纤维支配{{瞳孔括约肌}}和{{睫状肌}}。上斜肌归{{滑车神经}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cn6",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "展神经损伤使{{外直肌}}瘫痪，出现{{内斜视}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cn5-branches",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "三叉神经分{{眼神经}}、{{上颌神经}}和{{下颌神经}}。下颌神经管咀嚼肌。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "corneal",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "角膜反射的感觉入路在{{三叉神经}}，闭眼的运动出路在{{面神经}}。两根神经损伤都可使角膜反射消失。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cn9",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "舌咽神经管{{腮腺}}分泌，以及舌后{{1/3}}的味觉。舌前 2/3 味觉走{{面神经}}，一般感觉走{{三叉神经}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cn10-range",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "迷走神经分布到颈、胸腔脏器和腹腔大部分脏器，但不到{{乙状结肠}}。喉上神经是它在颈部最大的分支。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cn8",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "前庭蜗神经损伤表现为伤侧{{耳聋}}和{{平衡障碍}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "epidural",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "硬膜外隙在硬脊膜与椎管内面骨膜之间，略呈{{负压}}。蛛网膜下隙里是{{脑脊液}}。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "skull-base",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "cloze",
+    "prompt": "硬脑膜在颅底与颅骨结合{{紧密}}，所以颅底骨折容易同时撕破硬脑膜和蛛网膜。",
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cn-sensory",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "list",
+    "prompt": "纯感觉脑神经",
+    "items": [
+      "嗅神经",
+      "视神经",
+      "前庭蜗神经"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  },
+  {
+    "id": "cn-para",
+    "block": "解剖",
+    "chapter": "神经",
+    "day": 8,
+    "type": "list",
+    "prompt": "含副交感纤维的脑神经",
+    "items": [
+      "动眼神经",
+      "面神经",
+      "舌咽神经",
+      "迷走神经"
+    ],
+    "note": "",
+    "source": "基础医学·解剖学"
+  }
+]
