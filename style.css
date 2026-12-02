@@ -248,6 +248,13 @@ textarea {
 
 .day p { margin: 0 0 8px; }
 
+ol.task {
+  margin: 0 0 10px;
+  padding-left: 1.3em;
+}
+
+ol.task li { margin: 6px 0; }
+
 .day a.jump {
   font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
   font-size: 15px;

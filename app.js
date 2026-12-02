@@ -2,6 +2,88 @@
   const KEY = "xianglan-recall-v1";
   const INTERVAL = { again: 1, hard: 2, good: 4 };
   const GRADE_LABEL = { again: "说不出", hard: "含糊", good: "会了" };
+  const READINGS = {
+    1: [
+      "打开《公共卫生管理岗讲义汇总》流行病学开头，只看三块：疾病频率的测量指标表、流行强度、三间分布。肺结核那道实务题先看题，先不要看参考答案。",
+      "再打开《公共卫生讲义汇总》：流行病学概论（定义、研究对象、三间），以及疾病分布里的测量指标、患病率升降、流行强度、三间分布。研究方法、营养及后面的章节今天不翻。",
+      "两份讲义合上，再开始回忆。同一指标只记一次，不要边看讲义边填空。"
+    ],
+    2: [
+      "《公共卫生管理岗讲义汇总》：流行病学研究方法那张对照表（病例对照、队列、实验）。血脂和冠心病那道实务题只看题干，优缺点留到做卡时再写。",
+      "《公共卫生讲义汇总》按这个顺序读：现况研究（普查和五种抽样）、队列研究、病例对照研究、两者比较、实验流行病学和盲法、筛检（灵敏度、特异度、串联和并联）。",
+      "「疾病监测与疾病预防」里今天只看疾病监测：主动、被动、哨点。三级预防留到第 4 天。读完合上再做卡。"
+    ],
+    3: [
+      "今天以《公共卫生管理岗讲义汇总》为主。先看突发公共卫生事件：定义、主要特征、四级和预警颜色、现场调查步骤、应急反应终止的条件。",
+      "接着看传染病学：流行过程的三个环节、预防、甲类病种和报告时限、乙类按甲类管理的两种。分论只看流感、霍乱、登革热的诊断和预防要点。",
+      "《公共卫生讲义汇总》今天不必另开新章。暴发步骤先在纸上按条默写，缺的晚上用卡补，不要抄成提纲。"
+    ],
+    4: [
+      "这一天最长。读完一块就用页面上的章节下拉做对应的卡，不要六块全部读完再回忆。",
+      "第一块，章节选「三级预防」：两份讲义里的第一、二、三级预防。",
+      "第二块，章节选「营养」：《公共卫生管理岗讲义汇总》和《公共卫生讲义汇总》的营养部分。只抓膳食里的盐、油克数，肥胖、糖尿病、高血压的饮食原则，维生素的共同特点和缺乏表现。",
+      "第三块，章节选「食品卫生」：食物中毒的发病特点、分类，以及沙门氏菌、副溶血性弧菌、金黄色葡萄球菌、肉毒梭菌、亚硝酸盐。",
+      "第四块，章节选「职业卫生」：铅、汞、苯、尘肺、中暑、噪声的表现和预防原则。",
+      "第五块，章节选「环境卫生」：碘缺乏、地方性氟中毒、地方性砷中毒，水俣病和痛痛病，大气污染的间接危害。",
+      "第六块，章节选「卫生监督」：监督主体、监督检查方式、听证、证据、许可。做完若还有时间，章节选「社会医学」，只看定义、三次卫生革命、医学模式、初级卫生保健和社区卫生服务。"
+    ],
+    5: [
+      "只打开《基础医学讲义汇总》第一部分解剖学。病理、药理、生化这两周不看。",
+      "绪论：解剖学姿势、轴和面，并把该节例题做一遍。",
+      "第一章骨学：骨的分类，椎骨，胸骨角，颅骨和翼点，加上例题。",
+      "第二章关节学：脊柱的韧带，肩关节、髋关节、膝关节。第三章肌学只看膈的三个裂孔和例题，肌肉名称少记。读完合上再做卡。"
+    ],
+    6: [
+      "《基础医学讲义汇总》第一部分。第四章消化系统：食管三个狭窄、胃的分部、十二指肠、阑尾麦氏点、肝外胆道和胆囊三角、胰。",
+      "第五章呼吸系统：鼻旁窦的开口、左右主支气管的区别、肺叶和肺段里左肺没有中叶、胸膜腔和肋膈隐窝。",
+      "每章先做讲义里的例题，再合上讲义做卡。例题没写到的肌肉和毗邻，今天不扩展。"
+    ],
+    7: [
+      "《基础医学讲义汇总》第一部分，第六到十二章。",
+      "泌尿生殖：肾蒂的前后排列、输尿管三个狭窄、膀胱三角、男性尿道的两个弯曲、子宫的固定装置。",
+      "第九章腹膜：内位、间位、外位器官。",
+      "心血管和淋巴：心的各腔出入口、传导系、主动脉弓的分支、面部危险三角、肝门静脉的交通、胸导管收集的范围。读完一块可先做对应章节的卡。"
+    ],
+    8: [
+      "《基础医学讲义汇总》第一部分，第十三到十九章。",
+      "视器：眼球壁、房水循环、眼外肌由哪条神经支配。前庭蜗器：听骨链和声音的传导途径。",
+      "神经：语言中枢的位置、内囊损伤、臂丛损伤后的畸形手、十二对脑神经、视觉通路不同部位损伤后的视野。",
+      "第十九章脑和脊髓被膜：硬膜外隙里有什么。这天卡多，感官和神经可以分两次读、分两次做。"
+    ],
+    9: [
+      "打开《基础医学讲义汇总》第二部分生理学。从第一章绪论到第三章血液。第一部分解剖今天不复习，病理不要翻。",
+      "绪论：内环境、神经调节、体液调节、自身调节，负反馈和正反馈。",
+      "细胞：跨膜转运、钠钾泵、静息电位、动作电位、不应期的顺序。",
+      "血液：血浆渗透压、红细胞白细胞血小板的正常值、ABO 和 Rh。数字看的时候盖住再默一遍，然后合上做卡。"
+    ],
+    10: [
+      "《基础医学讲义汇总》第二部分，第四章循环生理和第五章呼吸。",
+      "循环：心动周期里瓣膜的开关、搏出量、射血分数、后负荷、心肌动作电位的平台期、动脉血压的影响因素、中心静脉压。",
+      "呼吸：肺容积和肺容量、氧解离曲线的左移右移、中枢和外周化学感受器。",
+      "调节环路用自己的话在纸上画一圈，再打开网站对卡。"
+    ],
+    11: [
+      "《基础医学讲义汇总》第二部分，第六到十章。读完一章就做这一章的卡。",
+      "消化和吸收：胃液的成分、胰液里的酶、糖脂肪蛋白质主要在哪一段吸收。",
+      "能量代谢与体温：测基础代谢的条件、体温升高到什么程度主要靠蒸发散热。",
+      "尿：肾小球有效滤过压、水利尿和渗透性利尿的差别、抗利尿激素。",
+      "神经功能：交感和副交感的对照。内分泌：生长激素过多过少、呆小症、胰岛素、糖皮质激素的来源和效应。"
+    ],
+    12: [
+      "今天不打开新章节，也不把前几天的讲义再读一遍。",
+      "只做《公共卫生管理岗讲义汇总》里的实务题：肺结核的发病率患病率死亡率和病死率、队列研究的设计与优缺点、暴发调查步骤。",
+      "在网站的输入框里先写完，再对参考答案。缺的条目记下来，不要把答案抄回讲义。"
+    ],
+    13: [
+      "不看新的章节。只复习解剖和生理里标过「说不出」或「含糊」的卡。",
+      "某一张连续说不出，再翻《基础医学讲义汇总》里对应的那一节，看完立刻合上，只重做这一张。",
+      "公卫今天不用开讲义，除非这张卡你已经完全对不上概念。"
+    ],
+    14: [
+      "三块里仍然是「说不出」或「含糊」的卡，过一遍就结束。",
+      "会了的内容不要再翻讲义。讲义只在某张卡对不上时，打开那一节看一遍。"
+    ]
+  };
 
   const deck = Array.isArray(window.DECK) ? window.DECK : [];
   const byId = new Map(deck.map((c) => [c.id, c]));
@@ -15,6 +97,7 @@
       data.cards = data.cards || {};
       data.studyDay = clampDay(data.studyDay || 1);
       data.blankDay = data.blankDay || 0;
+      data.readDay = data.readDay || 0;
       return data;
     } catch (e) {
       return { studyDay: 1, cards: {}, blankDay: 0 };
@@ -212,41 +295,19 @@
     stat.textContent = "整套 " + st.total + " 张 · 做过 " + st.seen +
       " · 会了 " + st.good + " · 含糊 " + st.hard + " · 说不出 " + st.again;
 
-    const showTimer = mode === "today" && !chapter && store.blankDay !== store.studyDay && store.studyDay <= 11;
-    if (showTimer && timerLeft <= 0 && !timer) timerLeft = 10 * 60;
-
-    if (showTimer && timerLeft > 0) {
-      const m = String(Math.floor(timerLeft / 60)).padStart(2, "0");
-      const s = String(timerLeft % 60).padStart(2, "0");
-      root.innerHTML = '<section class="card"><p class="kicker">先闭卷</p>' +
-        "<p>第 " + store.studyDay + " 天的新卡先别看。用十分钟把昨天和今天的章节在纸上写出来，写不出的晚上再做卡。</p>" +
-        '<p class="timer" id="clock">' + m + ":" + s + "</p>" +
-        '<div class="grades"><button type="button" id="skip-blank">跳过，直接做卡</button></div></section>';
+    const showReading = store.studyDay <= 11 && store.readDay !== store.studyDay && mode !== "cases" && mode !== "weak";
+    if (showReading) {
+      const steps = READINGS[store.studyDay] || [];
+      root.innerHTML = '<section class="card"><p class="kicker">第 ' + store.studyDay + ' 天 · 先看讲义</p>' +
+        "<p>下面这几节读一遍就合上。只抓数字、名称、方向、时限，以及两个概念差在哪，不要抄笔记。</p>" +
+        '<ol class="task">' + steps.map((s) => "<li>" + escapeHtml(s) + "</li>").join("") + "</ol>" +
+        '<div class="grades"><button type="button" id="read-done">讲义看完了，开始回忆</button></div></section>';
       bar.style.width = "0%";
-      document.getElementById("skip-blank").onclick = function () {
-        stopTimer();
-        store.blankDay = store.studyDay;
+      document.getElementById("read-done").onclick = function () {
+        store.readDay = store.studyDay;
         save(store);
         render();
       };
-      if (!timer) {
-        timer = setInterval(function () {
-          timerLeft -= 1;
-          if (timerLeft <= 0) {
-            stopTimer();
-            store.blankDay = store.studyDay;
-            save(store);
-            render();
-          } else {
-            const clock = document.getElementById("clock");
-            if (clock) {
-              const mm = String(Math.floor(timerLeft / 60)).padStart(2, "0");
-              const ss = String(timerLeft % 60).padStart(2, "0");
-              clock.textContent = mm + ":" + ss;
-            }
-          }
-        }, 1000);
-      }
       return;
     }
 
@@ -382,6 +443,7 @@
       if (!confirm("只清除本机复习记录，卡还在。")) return;
       store.cards = {};
       store.blankDay = 0;
+      store.readDay = 0;
       save(store);
       cursor = 0;
       render();
@@ -450,6 +512,10 @@
     const caseN = deck.filter((c) => c.type === "case").length;
     const caseEl = document.getElementById("case-count");
     if (caseEl) caseEl.textContent = "案例 " + caseN + " 道";
+    root.querySelectorAll("[data-read]").forEach((el) => {
+      const steps = READINGS[el.getAttribute("data-read")] || [];
+      el.innerHTML = steps.map((s) => "<li>" + escapeHtml(s) + "</li>").join("");
+    });
   }
 
   document.addEventListener("DOMContentLoaded", function () {
