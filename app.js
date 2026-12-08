@@ -82,6 +82,31 @@
     14: [
       "三块里仍然是「说不出」或「含糊」的卡，过一遍就结束。",
       "会了的内容不要再翻讲义。讲义只在某张卡对不上时，打开那一节看一遍。"
+    ],
+    15: [
+      "打开《医学相关知识讲义汇总》考点 4 传染病防治法和考点 5 突发公共卫生事件。药品法、医师法、护士条例不看。",
+      "只记分类、谁负责报告、2 小时和 24 小时、隔离和紧急措施、菌种审批、预防接种异常反应、艾滋病自愿检测。",
+      "突发事件再记省级 1 小时、机构 2 小时这条报告链。合上后再做第 15 天的卡。"
+    ],
+    16: [
+      "打开《小科目讲义汇总》的医学微生物学，从绪论到厌氧性细菌。",
+      "只抓三类微生物、革兰染色和内毒素、芽胞与高压蒸汽、消毒和灭菌的差别、内外毒素、球菌、肠杆菌、弧菌、破伤风和肉毒。",
+      "噬菌体、真菌形态、铜绿假单胞菌今天不看。支原体和立克次体留到第 17 天。"
+    ],
+    17: [
+      "继续医学微生物学：病毒绪论，以及呼吸道、肠道、乙肝、狂犬。支原体只留肺炎支原体的传播。立克次体只留媒介。真菌只留黄曲霉毒素。",
+      "手足口、脊灰、轮状病毒、诺如病毒各记一条途径或人群。",
+      "人乳头瘤病毒和噬菌体不排。"
+    ],
+    18: [
+      "打开《小科目讲义汇总》医学免疫学四章，细胞生物学不要往后翻。",
+      "细只细在：骨髓和胸腺、CD4 与 CD8、抗原和半抗原、五类免疫球蛋白、四型超敏反应。",
+      "口诀要能自己说出来：一超过敏和哮喘，二超溶血甲亢，三超风肾，四超接触结核。"
+    ],
+    19: [
+      "打开《小科目讲义汇总》里的传染病学，不打开临床医学讲义。",
+      "总论只看五种感染过程、水平传播和垂直传播。各论只看病毒性肝炎、伤寒、疟疾、艾滋病。",
+      "血吸虫只记接触疫水这一条途径。寄生虫章里的疟原虫厚薄血膜和乙胺嘧啶，对照着看一遍。蛔虫、蛲虫、钩虫不展开。"
     ]
   };
 
@@ -111,7 +136,7 @@
   function clampDay(n) {
     n = parseInt(n, 10);
     if (!n || n < 1) return 1;
-    if (n > 14) return 14;
+    if (n > 19) return 19;
     return n;
   }
 
@@ -163,7 +188,7 @@
     list.forEach((c) => {
       const s = cardState(c.id);
       if (s && s.dueDay <= day) due.push(c);
-      else if (!s && c.day === day && day <= 11) fresh.push(c);
+      else if (!s && c.day === day && (day <= 11 || day >= 15)) fresh.push(c);
     });
     const ordered = interleave(due).concat(fresh);
     if (day === 12) {
@@ -295,7 +320,8 @@
     stat.textContent = "整套 " + st.total + " 张 · 做过 " + st.seen +
       " · 会了 " + st.good + " · 含糊 " + st.hard + " · 说不出 " + st.again;
 
-    const showReading = store.studyDay <= 11 && store.readDay !== store.studyDay && mode !== "cases" && mode !== "weak";
+    const showReading = store.readDay !== store.studyDay && mode !== "cases" && mode !== "weak" &&
+      (store.studyDay <= 11 || store.studyDay >= 15);
     if (showReading) {
       const steps = READINGS[store.studyDay] || [];
       root.innerHTML = '<section class="card"><p class="kicker">第 ' + store.studyDay + ' 天 · 先看讲义</p>' +
@@ -340,7 +366,7 @@
         : "还没有标成「说不出」或「含糊」的卡。";
     }
     if (mode === "cases") return "案例卡还没装进这套数据。";
-    if (store.studyDay >= 12) return "第 12–14 天不发新卡。第 12 天做案例，第 13–14 天只清说不出和含糊的。";
+    if (store.studyDay >= 12 && store.studyDay <= 14) return "第 12–14 天不发新卡。第 12 天做案例，第 13–14 天只清说不出和含糊的。";
     return "今天的新卡做完了，到期的也清完了。把「今天是第几天」往后拨，或到十四天页看下一天。";
   }
 

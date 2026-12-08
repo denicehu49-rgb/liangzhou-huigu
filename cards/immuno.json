@@ -1,0 +1,359 @@
+[
+  {
+    "id": "marrow",
+    "block": "免疫",
+    "chapter": "免疫概述",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "B 细胞和 NK 细胞在{{骨髓}}分化成熟。T 细胞在{{胸腺}}分化成熟。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "peripheral",
+    "block": "免疫",
+    "chapter": "免疫概述",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "外周免疫器官里，结构最完备的是{{淋巴结}}，最大的是{{脾}}。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "immune-3",
+    "block": "免疫",
+    "chapter": "免疫概述",
+    "day": 18,
+    "type": "list",
+    "prompt": "免疫系统的三种作用，以及功能不足时分别容易出现什么",
+    "items": [
+      "免疫防御不足：免疫缺陷和感染",
+      "免疫监视不足：肿瘤",
+      "免疫自稳不足：自身免疫病"
+    ],
+    "note": "防御过强则出现超敏反应。",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "innate-adaptive",
+    "block": "免疫",
+    "chapter": "免疫概述",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "固有免疫是进化中形成的。适应性免疫是后天获得的，由特异性免疫细胞和{{抗体}}参与。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "cd4",
+    "block": "免疫",
+    "chapter": "免疫细胞",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "CD4 在辅助 T 细胞上，结合 APC 的 MHC {{Ⅱ}}类分子，也是 HIV {{gp120}} 的受体。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "cd8",
+    "block": "免疫",
+    "chapter": "免疫细胞",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "CD8 在细胞毒性 T 细胞上，结合 MHC {{Ⅰ}}类分子，能特异性杀伤靶细胞。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "memory-t",
+    "block": "免疫",
+    "chapter": "免疫细胞",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "记忆 T 细胞再次遇到{{相同}}抗原时迅速活化，介导再次免疫应答。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "plasma",
+    "block": "免疫",
+    "chapter": "免疫细胞",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "效应 B 细胞是{{抗体}}的主要来源，通过分泌抗体介导体液免疫。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "nk",
+    "block": "免疫",
+    "chapter": "免疫细胞",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "NK 细胞能选择性杀伤病毒感染细胞和肿瘤细胞，也能通过{{ADCC}}杀伤这些靶细胞。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "apc",
+    "block": "免疫",
+    "chapter": "免疫细胞",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "专职抗原提呈细胞里，提呈能力最强的是{{树突状细胞}}。另外还有单核巨噬细胞和 B 细胞。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hapten",
+    "block": "免疫",
+    "chapter": "抗原抗体",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "完全抗原同时有免疫原性和免疫反应性。半抗原只有免疫{{反应性}}，没有免疫原性。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hetero",
+    "block": "免疫",
+    "chapter": "抗原抗体",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "存在于不同种属之间的共同抗原叫{{异嗜性}}抗原。同一种属不同个体之间的不同抗原叫{{同种异型}}抗原。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "cdr",
+    "block": "免疫",
+    "chapter": "抗原抗体",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "抗体 V 区负责识别并结合抗原，其中起决定作用的是{{CDR}}。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "igg-cross",
+    "block": "免疫",
+    "chapter": "抗原抗体",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "IgG 含量最高、半衰期最长，是{{再次}}免疫应答的主要抗体。IgG 能通过{{胎盘}}。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "igm",
+    "block": "免疫",
+    "chapter": "抗原抗体",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "IgM 是五聚体，分子量最大，是{{初次}}应答里最早出现的抗体。血清里查出病原体特异性 IgM，提示{{新近}}感染。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "iga",
+    "block": "免疫",
+    "chapter": "抗原抗体",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "分泌型 IgA 是外分泌液里的主要抗体，负责{{黏膜}}局部免疫。婴儿可从母亲{{初乳}}获得，属于自然被动免疫。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "igd",
+    "block": "免疫",
+    "chapter": "抗原抗体",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "膜 IgD 是 B 细胞分化{{成熟}}的标志。未成熟 B 细胞只表达膜 IgM。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "ige",
+    "block": "免疫",
+    "chapter": "抗原抗体",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "IgE 含量最少，是亲细胞抗体，与抗{{寄生虫}}免疫有关，也介导Ⅰ型超敏反应。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hyper-table",
+    "block": "免疫",
+    "chapter": "超敏反应",
+    "day": 18,
+    "type": "table",
+    "caption": "四型超敏反应。盖住介质和代表病。",
+    "headers": [
+      "型",
+      "名称",
+      "介导",
+      "代表"
+    ],
+    "rows": [
+      [
+        "Ⅰ型",
+        "速发型",
+        "IgE",
+        "过敏性休克、哮喘、荨麻疹"
+      ],
+      [
+        "Ⅱ型",
+        "细胞毒型",
+        "IgG或IgM",
+        "输血反应、新生儿溶血、甲亢"
+      ],
+      [
+        "Ⅲ型",
+        "免疫复合物型",
+        "免疫复合物沉积",
+        "血清病、链球菌感染后肾炎"
+      ],
+      [
+        "Ⅳ型",
+        "迟发型",
+        "T细胞",
+        "结核、接触性皮炎"
+      ]
+    ],
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hyper-r0c1",
+    "block": "免疫",
+    "chapter": "超敏反应",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "型是Ⅰ型时，名称是{{速发型}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hyper-r0c2",
+    "block": "免疫",
+    "chapter": "超敏反应",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "型是Ⅰ型时，介导是{{IgE}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hyper-r0c3",
+    "block": "免疫",
+    "chapter": "超敏反应",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "型是Ⅰ型时，代表是{{过敏性休克、哮喘、荨麻疹}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hyper-r1c1",
+    "block": "免疫",
+    "chapter": "超敏反应",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "型是Ⅱ型时，名称是{{细胞毒型}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hyper-r1c2",
+    "block": "免疫",
+    "chapter": "超敏反应",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "型是Ⅱ型时，介导是{{IgG或IgM}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hyper-r1c3",
+    "block": "免疫",
+    "chapter": "超敏反应",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "型是Ⅱ型时，代表是{{输血反应、新生儿溶血、甲亢}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hyper-r2c1",
+    "block": "免疫",
+    "chapter": "超敏反应",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "型是Ⅲ型时，名称是{{免疫复合物型}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hyper-r2c2",
+    "block": "免疫",
+    "chapter": "超敏反应",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "型是Ⅲ型时，介导是{{免疫复合物沉积}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hyper-r2c3",
+    "block": "免疫",
+    "chapter": "超敏反应",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "型是Ⅲ型时，代表是{{血清病、链球菌感染后肾炎}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hyper-r3c1",
+    "block": "免疫",
+    "chapter": "超敏反应",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "型是Ⅳ型时，名称是{{迟发型}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hyper-r3c2",
+    "block": "免疫",
+    "chapter": "超敏反应",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "型是Ⅳ型时，介导是{{T细胞}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hyper-r3c3",
+    "block": "免疫",
+    "chapter": "超敏反应",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "型是Ⅳ型时，代表是{{结核、接触性皮炎}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hyper-mnemonic",
+    "block": "免疫",
+    "chapter": "超敏反应",
+    "day": 18,
+    "type": "cloze",
+    "prompt": "口诀：一超{{过敏和哮喘}}，二超溶血甲亢，三超风肾复合，四超接触{{结核}}。",
+    "note": "",
+    "source": "小科目讲义"
+  }
+]

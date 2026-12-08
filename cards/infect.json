@@ -1,0 +1,426 @@
+[
+  {
+    "id": "inapparent",
+    "block": "传染病",
+    "chapter": "感染与肝炎",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "隐性感染临床上没有症状，只能靠免疫学检查发现。它是最{{常见}}的感染类型，也是最常见的{{传染源}}。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "apparent-rare",
+    "block": "传染病",
+    "chapter": "感染与肝炎",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "五种感染过程里，发生率最低的是{{显性感染}}。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "carrier-important",
+    "block": "传染病",
+    "chapter": "感染与肝炎",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "病原携带状态是最{{重要}}的传染源。潜伏性感染期间，病原体一般{{不排出}}体外。",
+    "note": "潜伏感染的例子有单纯疱疹、带状疱疹、疟疾、结核。",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "vertical",
+    "block": "传染病",
+    "chapter": "感染与肝炎",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "呼吸道、消化道、接触、虫媒、血液体液和医源性传播都属于{{水平}}传播。母婴传播属于{{垂直}}传播。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "blood-mcq",
+    "block": "传染病",
+    "chapter": "感染与肝炎",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "讲义选择题：主要通过血液传播的是{{艾滋病}}。麻疹和流感走呼吸道，菌痢走消化道。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "contact-schisto",
+    "block": "传染病",
+    "chapter": "感染与肝炎",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "接触疫水或疫土可传播{{钩端螺旋体病}}、{{血吸虫病}}和{{钩虫病}}。",
+    "note": "小科目寄生虫章没有血吸虫的检验方法，这里只记途径。",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hep-table",
+    "block": "传染病",
+    "chapter": "感染与肝炎",
+    "day": 19,
+    "type": "table",
+    "caption": "五型肝炎。盖住核酸和途径。",
+    "headers": [
+      "型",
+      "核酸",
+      "途径",
+      "易感"
+    ],
+    "rows": [
+      [
+        "甲肝",
+        "RNA",
+        "粪口",
+        "抗-HAV阴性者"
+      ],
+      [
+        "乙肝",
+        "DNA",
+        "血液体液、性、母婴",
+        "抗-HBs阴性者"
+      ],
+      [
+        "丙肝",
+        "RNA",
+        "血液体液、性、母婴",
+        "普遍易感"
+      ],
+      [
+        "丁肝",
+        "缺陷RNA",
+        "血液体液、性、母婴",
+        "普遍易感"
+      ],
+      [
+        "戊肝",
+        "RNA",
+        "粪口",
+        "显性感染多见于成人"
+      ]
+    ],
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hep-r0c1",
+    "block": "传染病",
+    "chapter": "感染与肝炎",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "型是甲肝时，核酸是{{RNA}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hep-r0c2",
+    "block": "传染病",
+    "chapter": "感染与肝炎",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "型是甲肝时，途径是{{粪口}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hep-r0c3",
+    "block": "传染病",
+    "chapter": "感染与肝炎",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "型是甲肝时，易感是{{抗-HAV阴性者}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hep-r1c1",
+    "block": "传染病",
+    "chapter": "感染与肝炎",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "型是乙肝时，核酸是{{DNA}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hep-r1c2",
+    "block": "传染病",
+    "chapter": "感染与肝炎",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "型是乙肝时，途径是{{血液体液、性、母婴}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hep-r1c3",
+    "block": "传染病",
+    "chapter": "感染与肝炎",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "型是乙肝时，易感是{{抗-HBs阴性者}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hep-r2c1",
+    "block": "传染病",
+    "chapter": "感染与肝炎",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "型是丙肝时，核酸是{{RNA}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hep-r2c2",
+    "block": "传染病",
+    "chapter": "感染与肝炎",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "型是丙肝时，途径是{{血液体液、性、母婴}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hep-r2c3",
+    "block": "传染病",
+    "chapter": "感染与肝炎",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "型是丙肝时，易感是{{普遍易感}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hep-r3c1",
+    "block": "传染病",
+    "chapter": "感染与肝炎",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "型是丁肝时，核酸是{{缺陷RNA}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hep-r3c2",
+    "block": "传染病",
+    "chapter": "感染与肝炎",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "型是丁肝时，途径是{{血液体液、性、母婴}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hep-r3c3",
+    "block": "传染病",
+    "chapter": "感染与肝炎",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "型是丁肝时，易感是{{普遍易感}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hep-r4c1",
+    "block": "传染病",
+    "chapter": "感染与肝炎",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "型是戊肝时，核酸是{{RNA}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hep-r4c2",
+    "block": "传染病",
+    "chapter": "感染与肝炎",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "型是戊肝时，途径是{{粪口}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hep-r4c3",
+    "block": "传染病",
+    "chapter": "感染与肝炎",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "型是戊肝时，易感是{{显性感染多见于成人}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hav-igm",
+    "block": "传染病",
+    "chapter": "感染与肝炎",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "急性肝炎同时抗-HAV {{IgM}}阳性，可确诊甲肝。甲肝没有病毒{{携带}}状态。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hbv-mother",
+    "block": "传染病",
+    "chapter": "感染与肝炎",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "在我国，人群中 HBsAg 阳性携带者有{{30%}}以上由母婴传播积累而来。传染性与体液中 HBV {{DNA}}含量成正比。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hbs-survey",
+    "block": "传染病",
+    "chapter": "感染与肝炎",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "乙肝血清流行率调查常用 HBsAg、抗-HBs、抗-HBc。HBsAg 看{{感染}}水平，抗-HBs 看{{免疫}}水平。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hbv-sex",
+    "block": "传染病",
+    "chapter": "感染与肝炎",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "乙肝流行没有明显{{季节性}}，以散发为主，并有{{家庭}}聚集。男性高于女性。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "typhoid-pulse",
+    "block": "传染病",
+    "chapter": "伤寒疟疾艾滋病",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "伤寒极期可有持续发热、表情淡漠、{{相对缓脉}}、玫瑰疹和肝脾肿大。最严重的并发症是{{肠穿孔}}，常见严重并发症还有肠出血。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "relapse",
+    "block": "传染病",
+    "chapter": "伤寒疟疾艾滋病",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "退热稳定一段时间后症状再次出现，叫{{复发}}。体温还没降到正常就再次升高，叫{{再燃}}。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "malaria-host",
+    "block": "传染病",
+    "chapter": "伤寒疟疾艾滋病",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "疟原虫的终末宿主是{{蚊}}，人是中间宿主。传播媒介是{{雌性按蚊}}。传染源是患者和带虫者。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "malaria-cycle",
+    "block": "传染病",
+    "chapter": "伤寒疟疾艾滋病",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "间日疟隔{{1天}}发作一次，三日疟隔{{2天}}一次。每次都经过寒战、高热、大汗热退。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "malaria-lab",
+    "block": "传染病",
+    "chapter": "伤寒疟疾艾滋病",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "疟疾最常用的检查是血液{{厚、薄}}涂片，吉姆萨染色后用油镜找疟原虫。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "malaria-drug",
+    "block": "传染病",
+    "chapter": "伤寒疟疾艾滋病",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "氯喹、青蒿素等杀灭{{红细胞内}}期，用来控制发作。伯氨喹还能杀肝细胞内迟发型子孢子，用于防止{{复发}}和传播。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hiv-cell",
+    "block": "传染病",
+    "chapter": "伤寒疟疾艾滋病",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "HIV 通过 gp120 与 {{CD4}} 结合，主要感染 CD4+ T 淋巴细胞。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hiv-route",
+    "block": "传染病",
+    "chapter": "伤寒疟疾艾滋病",
+    "day": 19,
+    "type": "list",
+    "prompt": "艾滋病的传播途径",
+    "items": [
+      "性接触，是主要途径",
+      "注射、血液和血制品",
+      "母婴",
+      "器官移植、人工授精和职业暴露"
+    ],
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hiv-latent",
+    "block": "传染病",
+    "chapter": "伤寒疟疾艾滋病",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "艾滋病无症状期一般可持续{{6～8年}}。此期抗-HIV 阳性，仍有{{传染性}}。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hiv-cd4",
+    "block": "传染病",
+    "chapter": "伤寒疟疾艾滋病",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "艾滋病期 CD4+ T 淋巴细胞多少于{{200}}/μL。最常见的机会性感染是{{肺孢子菌}}肺炎。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hiv-window",
+    "block": "传染病",
+    "chapter": "伤寒疟疾艾滋病",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "诊断必须经确证试验证实 HIV 抗体阳性。HIV RNA 和 p24 抗原检测能缩短抗体{{窗口期}}。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "malaria-smear2",
+    "block": "传染病",
+    "chapter": "伤寒疟疾艾滋病",
+    "day": 19,
+    "type": "cloze",
+    "prompt": "寄生虫章对疟原虫的另一条：主要致病阶段是{{红细胞内}}期。传染源是外周血中有{{配子体}}的患者和带虫者。预防用药常选{{乙胺嘧啶}}。",
+    "note": "",
+    "source": "小科目讲义"
+  }
+]

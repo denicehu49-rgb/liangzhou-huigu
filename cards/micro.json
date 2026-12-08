@@ -1,0 +1,790 @@
+[
+  {
+    "id": "micro-kind-table",
+    "block": "微生物",
+    "chapter": "细菌总论",
+    "day": 16,
+    "type": "table",
+    "caption": "三大类微生物。盖住后面三列。",
+    "headers": [
+      "类型",
+      "结构",
+      "核酸",
+      "举例"
+    ],
+    "rows": [
+      [
+        "非细胞型",
+        "无细胞结构，只能在活细胞内增殖",
+        "DNA或RNA",
+        "病毒"
+      ],
+      [
+        "原核细胞型",
+        "无核膜核仁，只有核糖体",
+        "DNA和RNA",
+        "细菌、支原体、立克次体"
+      ],
+      [
+        "真核细胞型",
+        "有核膜核仁和完整细胞器",
+        "DNA和RNA",
+        "真菌"
+      ]
+    ],
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "micro-kind-r0c1",
+    "block": "微生物",
+    "chapter": "细菌总论",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "类型是非细胞型时，结构是{{无细胞结构，只能在活细胞内增殖}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "micro-kind-r0c2",
+    "block": "微生物",
+    "chapter": "细菌总论",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "类型是非细胞型时，核酸是{{DNA或RNA}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "micro-kind-r0c3",
+    "block": "微生物",
+    "chapter": "细菌总论",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "类型是非细胞型时，举例是{{病毒}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "micro-kind-r1c1",
+    "block": "微生物",
+    "chapter": "细菌总论",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "类型是原核细胞型时，结构是{{无核膜核仁，只有核糖体}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "micro-kind-r1c2",
+    "block": "微生物",
+    "chapter": "细菌总论",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "类型是原核细胞型时，核酸是{{DNA和RNA}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "micro-kind-r1c3",
+    "block": "微生物",
+    "chapter": "细菌总论",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "类型是原核细胞型时，举例是{{细菌、支原体、立克次体}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "micro-kind-r2c1",
+    "block": "微生物",
+    "chapter": "细菌总论",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "类型是真核细胞型时，结构是{{有核膜核仁和完整细胞器}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "micro-kind-r2c2",
+    "block": "微生物",
+    "chapter": "细菌总论",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "类型是真核细胞型时，核酸是{{DNA和RNA}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "micro-kind-r2c3",
+    "block": "微生物",
+    "chapter": "细菌总论",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "类型是真核细胞型时，举例是{{真菌}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "micro-basic-struct",
+    "block": "微生物",
+    "chapter": "细菌总论",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "细菌都有的基本结构是细胞壁、细胞膜、细胞质和{{核质}}。核质没有核膜，也叫{{拟核}}。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "micro-special",
+    "block": "微生物",
+    "chapter": "细菌总论",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "只有部分细菌才有的特殊结构是{{荚膜}}、{{鞭毛}}、{{菌毛}}、{{芽胞}}。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "g-wall",
+    "block": "微生物",
+    "chapter": "细菌总论",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "革兰阳性菌肽聚糖有五肽交联桥，对溶菌酶和青霉素{{敏感}}。革兰阴性菌有{{外膜}}，对青霉素不敏感。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "lipid-a",
+    "block": "微生物",
+    "chapter": "细菌总论",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "革兰阴性菌脂多糖里的{{脂质A}}，是内毒素毒性和生物学活性的主要组分。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "l-form",
+    "block": "微生物",
+    "chapter": "细菌总论",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "细胞壁受损后在高渗环境仍能存活的细菌叫{{L型}}。阳性菌缺壁后是原生质体，阴性菌是{{原生质球}}。支原体是天然没有细胞壁的微生物。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "ribosome",
+    "block": "微生物",
+    "chapter": "细菌总论",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "细菌核糖体是{{70S}}，由 50S 和 30S 组成。链霉素结合{{30S}}，红霉素结合{{50S}}。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "micro-capsule",
+    "block": "微生物",
+    "chapter": "细菌总论",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "荚膜的作用是抗吞噬、黏附、抗有害物质，是重要的{{毒力}}因子。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "pili",
+    "block": "微生物",
+    "chapter": "细菌总论",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "普通菌毛负责{{黏附}}。性菌毛见于少数革兰{{阴性}}菌。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "spore",
+    "block": "微生物",
+    "chapter": "细菌总论",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "芽胞是细菌的{{休眠}}状态。一个细菌只形成一个芽胞。判断灭菌是否彻底，要看能否杀死{{芽胞}}，最可靠的是{{压力蒸汽灭菌}}。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "log-phase",
+    "block": "微生物",
+    "chapter": "细菌总论",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "对数期细菌形态典型，对外界因素{{敏感}}。芽胞、外毒素和抗生素等多在{{稳定期}}产生。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "disinfect",
+    "block": "微生物",
+    "chapter": "消毒灭菌",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "消毒杀灭病原微生物，但不一定杀死{{芽胞}}。灭菌要杀灭全部微生物，包括芽胞。防腐只是{{抑制}}生长，细菌不一定死亡。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "autoclave",
+    "block": "微生物",
+    "chapter": "消毒灭菌",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "高压蒸汽灭菌常用{{121.3℃}}、15～20 分钟，能杀灭包括芽胞在内的所有微生物。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "pasteur",
+    "block": "微生物",
+    "chapter": "消毒灭菌",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "巴氏消毒用于{{牛奶}}和酒类。一种条件是 61.1～62.8℃、30 分钟，另一种是 71.7℃、15～30 秒。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "micro-uv",
+    "block": "微生物",
+    "chapter": "消毒灭菌",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "紫外线杀菌作用最强的波长约{{265～266 nm}}，用于空气和不耐热物品的{{表面}}消毒。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "micro-filter",
+    "block": "微生物",
+    "chapter": "消毒灭菌",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "滤过除菌能去掉液体里的细菌和真菌，但不能去掉{{病毒}}和{{支原体}}。用于血清、毒素、抗生素。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "high-disinfectant",
+    "block": "微生物",
+    "chapter": "消毒灭菌",
+    "day": 16,
+    "type": "list",
+    "prompt": "讲义列出的高效消毒剂",
+    "items": [
+      "含氯消毒剂",
+      "过氧化物",
+      "醛类",
+      "环氧乙烷"
+    ],
+    "note": "碘伏和乙醇是中效。苯扎溴铵是低效。",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "toxin-table",
+    "block": "微生物",
+    "chapter": "内外毒素",
+    "day": 16,
+    "type": "table",
+    "caption": "内毒素和外毒素。盖住来源、成分和抗原性。",
+    "headers": [
+      "毒素",
+      "来源",
+      "成分",
+      "热",
+      "毒性",
+      "抗原"
+    ],
+    "rows": [
+      [
+        "内毒素",
+        "革兰阴性菌",
+        "脂多糖",
+        "耐热",
+        "弱，无组织选择性",
+        "不能做成类毒素"
+      ],
+      [
+        "外毒素",
+        "阳性菌和少数阴性菌",
+        "蛋白质",
+        "不耐热",
+        "强，有选择性",
+        "可做成类毒素"
+      ]
+    ],
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "toxin-r0c1",
+    "block": "微生物",
+    "chapter": "内外毒素",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "毒素是内毒素时，来源是{{革兰阴性菌}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "toxin-r0c2",
+    "block": "微生物",
+    "chapter": "内外毒素",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "毒素是内毒素时，成分是{{脂多糖}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "toxin-r0c3",
+    "block": "微生物",
+    "chapter": "内外毒素",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "毒素是内毒素时，热是{{耐热}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "toxin-r0c4",
+    "block": "微生物",
+    "chapter": "内外毒素",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "毒素是内毒素时，毒性是{{弱，无组织选择性}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "toxin-r0c5",
+    "block": "微生物",
+    "chapter": "内外毒素",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "毒素是内毒素时，抗原是{{不能做成类毒素}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "toxin-r1c1",
+    "block": "微生物",
+    "chapter": "内外毒素",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "毒素是外毒素时，来源是{{阳性菌和少数阴性菌}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "toxin-r1c2",
+    "block": "微生物",
+    "chapter": "内外毒素",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "毒素是外毒素时，成分是{{蛋白质}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "toxin-r1c3",
+    "block": "微生物",
+    "chapter": "内外毒素",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "毒素是外毒素时，热是{{不耐热}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "toxin-r1c4",
+    "block": "微生物",
+    "chapter": "内外毒素",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "毒素是外毒素时，毒性是{{强，有选择性}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "toxin-r1c5",
+    "block": "微生物",
+    "chapter": "内外毒素",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "毒素是外毒素时，抗原是{{可做成类毒素}}",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "endo-wbc",
+    "block": "微生物",
+    "chapter": "内外毒素",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "内毒素使白细胞先降后升。例外是{{伤寒}}沙门菌，白细胞持续降低。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "exo-formalin",
+    "block": "微生物",
+    "chapter": "内外毒素",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "外毒素经 0.3%～0.4% {{甲醛}}处理可成为类毒素。内毒素不能。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "ld50",
+    "block": "微生物",
+    "chapter": "内外毒素",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "毒力常用半数致死量和半数感染量表示。毒力越强，这两个数值越{{小}}。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "opportunist",
+    "block": "微生物",
+    "chapter": "内外毒素",
+    "day": 16,
+    "type": "list",
+    "prompt": "正常菌群变成机会致病菌的三种情况",
+    "items": [
+      "寄居部位改变",
+      "宿主免疫功能下降",
+      "菌群失调，出现二重感染"
+    ],
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "staph-coag",
+    "block": "微生物",
+    "chapter": "致病菌",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "凝固酶阳性的葡萄球菌多为{{金黄色葡萄球菌}}，是该属里毒力最强的。凝固酶阴性的如{{表皮}}葡萄球菌。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "staph-toxin-dz",
+    "block": "微生物",
+    "chapter": "致病菌",
+    "day": 16,
+    "type": "list",
+    "prompt": "金葡菌外毒素引起的疾病",
+    "items": [
+      "食物中毒",
+      "烫伤样皮肤综合征",
+      "毒性休克综合征"
+    ],
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "strep-late",
+    "block": "微生物",
+    "chapter": "致病菌",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "A 群链球菌感染后可出现的超敏反应病是{{风湿热}}和急性{{肾小球肾炎}}。毒素性疾病里有{{猩红热}}。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "pneumo",
+    "block": "微生物",
+    "chapter": "致病菌",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "肺炎链球菌的主要毒力因子是{{荚膜}}。它引起{{大叶性肺炎}}，还能用 IgA1 蛋白酶破坏黏膜免疫。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "mening",
+    "block": "微生物",
+    "chapter": "致病菌",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "脑膜炎奈瑟菌是革兰阴性双球菌，在病人脑脊液里多位于{{中性粒细胞}}内。人类是唯一宿主，主要经{{飞沫}}传播，引起流脑。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "gonorrhea",
+    "block": "微生物",
+    "chapter": "致病菌",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "淋病奈瑟菌只感染人，主要经{{性接触}}传播。患病母亲生产时，新生儿可发生淋球菌性{{结膜炎}}。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "entero-lactose",
+    "block": "微生物",
+    "chapter": "致病菌",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "肠杆菌科大多氧化酶{{阴性}}。志贺菌和沙门菌{{不发酵}}乳糖。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "e-coli-water",
+    "block": "微生物",
+    "chapter": "致病菌",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "大肠埃希菌用作粪便污染指标。100 mL 饮用水中不得检出{{总大肠菌群}}和{{大肠埃希菌}}。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "shigella",
+    "block": "微生物",
+    "chapter": "致病菌",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "志贺菌没有鞭毛、荚膜和芽胞，引起菌痢。传染源是病人和带菌者，没有{{动物}}宿主，经{{粪口}}传播。中毒性菌痢与{{内毒素}}有关。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "typhoid-sample",
+    "block": "微生物",
+    "chapter": "致病菌",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "肠热症取标本：第 1 周取{{外周血}}，第 2 周起取粪便和尿液，第 1～3 周都可取{{骨髓}}。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "widal",
+    "block": "微生物",
+    "chapter": "致病菌",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "肥达试验：伤寒 O≥{{80}} 且 H≥{{160}}，或恢复期较急性期升高{{4倍}}以上，支持诊断。只有 H 升高，要想到预防接种或回忆反应。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "cholera-motion",
+    "block": "微生物",
+    "chapter": "致病菌",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "霍乱弧菌革兰染色阴性，粪便里可呈{{鱼群}}状。悬滴可见穿梭或流星样运动。霍乱毒素是强烈的{{致泻}}毒素。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "vibrio-para",
+    "block": "微生物",
+    "chapter": "致病菌",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "副溶血性弧菌{{嗜盐}}，经海产品或生熟不分的容器感染，是沿海细菌性胃肠炎的主要病因。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "tetanus-cond",
+    "block": "微生物",
+    "chapter": "致病菌",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "破伤风梭菌要在伤口的{{厌氧}}环境里致病，例如窄而深的刺伤、坏死组织多，或同时有需氧菌混合感染。主要毒素是{{痉挛毒素}}。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "botox",
+    "block": "微生物",
+    "chapter": "致病菌",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "肉毒毒素抑制神经肌肉接头释放{{乙酰胆碱}}，引起{{弛缓性}}瘫痪。它是已知最剧烈的毒物。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "perfringens",
+    "block": "微生物",
+    "chapter": "致病菌",
+    "day": 16,
+    "type": "cloze",
+    "prompt": "产气荚膜梭菌在牛乳培养基里出现{{汹涌发酵}}。它可以引起气性坏疽、食物中毒和坏死性肠炎。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "virus-unit",
+    "block": "微生物",
+    "chapter": "病毒与其他",
+    "day": 17,
+    "type": "cloze",
+    "prompt": "病毒没有细胞结构，用{{电子显微镜}}观察，单位是纳米。增殖方式是{{复制}}。核酸只有 DNA 或 RNA 一种。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "capsid",
+    "block": "微生物",
+    "chapter": "病毒与其他",
+    "day": 17,
+    "type": "cloze",
+    "prompt": "衣壳是病毒的蛋白质外壳，也是主要{{抗原}}成分，能保护核酸并介导病毒进入细胞。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "ifn",
+    "block": "微生物",
+    "chapter": "病毒与其他",
+    "day": 17,
+    "type": "cloze",
+    "prompt": "Ⅰ型干扰素是 IFN-α 和 IFN-β，{{抗病毒}}作用强于免疫调节。Ⅱ型 IFN-γ 则以免疫调节和抑制肿瘤为主。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "rsv",
+    "block": "微生物",
+    "chapter": "病毒与其他",
+    "day": 17,
+    "type": "cloze",
+    "prompt": "呼吸道合胞病毒主要引起婴儿{{支气管炎}}和支气管肺炎。麻疹病毒、腮腺炎病毒都属于{{副黏}}病毒。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "rubella",
+    "block": "微生物",
+    "chapter": "病毒与其他",
+    "day": 17,
+    "type": "cloze",
+    "prompt": "风疹病毒除了引起小儿风疹，感染胎儿可造成{{先天性风疹综合征}}。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "sars",
+    "block": "微生物",
+    "chapter": "病毒与其他",
+    "day": 17,
+    "type": "cloze",
+    "prompt": "严重急性呼吸综合征的病原是{{SARS冠状病毒}}。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "polio",
+    "block": "微生物",
+    "chapter": "病毒与其他",
+    "day": 17,
+    "type": "cloze",
+    "prompt": "脊髓灰质炎病毒经{{粪口}}传播，侵犯脊髓{{前角}}运动神经元，引起急性弛缓性肢体麻痹。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hfmd",
+    "block": "微生物",
+    "chapter": "病毒与其他",
+    "day": 17,
+    "type": "cloze",
+    "prompt": "手足口病的病原包括柯萨奇病毒{{A16}}型和肠道病毒{{A71}}型。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "rota",
+    "block": "微生物",
+    "chapter": "病毒与其他",
+    "day": 17,
+    "type": "cloze",
+    "prompt": "A 种轮状病毒是{{婴幼儿}}重症腹泻最常见的病原，表现为水样腹泻。B 种引起{{成人}}腹泻。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "noro",
+    "block": "微生物",
+    "chapter": "病毒与其他",
+    "day": 17,
+    "type": "cloze",
+    "prompt": "诺如病毒是全球急性病毒性胃肠炎{{暴发}}的主要病原之一。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "hbv-route",
+    "block": "微生物",
+    "chapter": "病毒与其他",
+    "day": 17,
+    "type": "cloze",
+    "prompt": "乙肝病毒是{{DNA}}病毒。传染源是病人或无症状携带者。途径是血液和血制品、母婴、性接触及密切接触。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "rabies",
+    "block": "微生物",
+    "chapter": "病毒与其他",
+    "day": 17,
+    "type": "cloze",
+    "prompt": "狂犬病病毒嗜神经。狂躁型约占 80%，特点是{{恐水}}。神经细胞质里的{{内基小体}}可辅助诊断。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "mp",
+    "block": "微生物",
+    "chapter": "病毒与其他",
+    "day": 17,
+    "type": "cloze",
+    "prompt": "肺炎支原体经空气{{飞沫}}传播，引起原发性非典型肺炎，也就是{{间质性}}肺炎。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "rickettsia",
+    "block": "微生物",
+    "chapter": "病毒与其他",
+    "day": 17,
+    "type": "cloze",
+    "prompt": "流行性斑疹伤寒的媒介是{{人虱}}，宿主是人。恙虫病的媒介是{{恙螨}}，宿主是啮齿动物。",
+    "note": "",
+    "source": "小科目讲义"
+  },
+  {
+    "id": "aflatoxin",
+    "block": "微生物",
+    "chapter": "病毒与其他",
+    "day": 17,
+    "type": "cloze",
+    "prompt": "真菌毒素可损伤肝、肾、神经和造血。{{黄曲霉}}毒素与肝癌有关。",
+    "note": "",
+    "source": "小科目讲义"
+  }
+]
